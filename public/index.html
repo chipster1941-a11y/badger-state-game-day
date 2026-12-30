@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Badger State Game Day</title>
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#7d0c18"><meta name="description" content="Schedules, TV networks, scores, standings and news for the Packers, Brewers and Badgers.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170b0d);--ink:light-dark(#1f1416,#f7ecec);--soft:light-dark(#66565a,#c4adb0);--rule:light-dark(#e2d8d9,#402a2e);--tint:light-dark(#f8efef,#251316);--link:light-dark(#a4121f,#ff9a9f);--win:light-dark(#17663c,#7fd6a3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:30px;margin-bottom:12px}h3{font-size:22px;margin:22px 0 4px}
+a{color:var(--link)}:focus-visible{outline:3px solid #f2b632;outline-offset:2px}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:linear-gradient(#7d0c18,#b5202a 58%,#e2673a);color:#fff;position:relative;overflow:hidden}
+header .w{position:relative;padding-top:22px;padding-bottom:clamp(120px,19vw,210px)}
+header h1{font-size:26px}
+#next{margin-top:22px;min-height:170px}
+#next p{margin:0;font-size:18px}#next .big{font-size:clamp(38px,6.4vw,68px);margin:4px 0 10px;max-width:16em}
+#next .tv{display:inline-block;background:#fff;color:#8c0f1b;font-weight:700;padding:3px 12px;border-radius:4px;margin-right:10px}
+header svg{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(110px,18vw,200px)}
+</style>
+<header><div class="w"><h1>Badger State Game Day</h1><div id="next" aria-live="polite"><p>Loading the schedule…</p></div></div>
+<svg viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="840" cy="118" r="54" fill="#ffc76b"/>
+<path d="M0 128Q170 70 380 116T800 108T1200 92V200H0Z" fill="#92202a"/>
+<g fill="#4d0a13"><path d="M470 150V104Q600 78 730 104V150Z"/><path d="M484 112V30h5v82zM711 112V30h5v82z"/></g>
+<path d="M482 116Q600 92 718 116V124Q600 101 482 124Z" fill="#c9414a"/>
+<g fill="#fff1c4"><rect x="470" y="16" width="34" height="17" rx="2"/><rect x="697" y="16" width="34" height="17" rx="2"/></g>
+<path d="M0 158Q260 104 560 146T1200 128V200H0Z" fill="#5c0e18"/>
+<g transform="translate(930 66)"><rect x="92" y="4" width="28" height="80" fill="#e9d9cf"/><rect x="108" y="4" width="12" height="80" fill="#bfa79c"/><path d="M92 4a14 14 0 0 1 28 0z" fill="#8f7d78"/><path d="M0 84V40L14 20 42 8 70 20 84 40V84Z" fill="#c62a33"/><path d="M42 8 70 20 84 40V84H58V40Z" fill="#9c1822"/><path d="M-5 42 11 17 42 3 73 17 89 42 82 44 68 23 42 12 16 23 2 44Z" fill="#fff"/><path d="M20 84V54H48V84ZM22 56 46 82M46 56 22 82" fill="#7a1019" stroke="#fff" stroke-width="3"/><rect x="28" y="26" width="13" height="13" fill="#ffd98a" stroke="#fff" stroke-width="2"/></g>
+<path d="M0 182Q320 132 700 172T1200 156V200H0Z" fill="#33070d"/>
+<path d="M60 172v-34M60 118l-17 32h34zM60 134l-21 32h42zM150 168v-24M150 122l-13 25h26zM150 134l-16 26h32z" fill="#240408" stroke="#240408" stroke-width="3"/>
+</svg></header>
+<style>
+nav{background:#33070d;position:sticky;top:0;z-index:5}
+nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:#f5dcdc;text-decoration:none;font-weight:600;padding:12px 14px;min-height:48px;border-bottom:4px solid transparent}
+nav a[aria-current]{color:#fff;border-color:#f2b632}
+main{padding-block:32px 56px;min-height:50vh}
+.cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px 48px;margin-bottom:44px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+ul{list-style:none;margin:0;padding:0}
+.g{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:2px 14px;padding:12px 0;border-top:1px solid var(--rule);align-items:start}
+.g time{font-weight:600;white-space:nowrap}.g small,.meta{display:block;color:var(--soft);font-size:14px;font-weight:400}
+.g b{font-size:18px;font-weight:600}
+.net{font-weight:700;text-align:right;max-width:120px}.net.no{font-weight:400;color:var(--soft);font-size:14px}
+.tag{display:inline-block;color:#fff;font-size:13px;font-weight:600;padding:1px 8px;border-radius:3px;background:#a4121f}
+.tag.packers{background:#1d4a35}.tag.brewers{background:#1b3a6b}
+.W{color:var(--win)}.L{color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{text-align:left;color:var(--soft);font-size:14px;font-weight:500}td,th{padding:7px 6px;border-bottom:1px solid var(--rule)}
+td:not(:nth-child(2)),th:not(:nth-child(2)){white-space:nowrap}td:nth-child(n+3),th:nth-child(n+3){text-align:right}
+tr.us td{background:#a4121f;color:#fff;font-weight:700;border-color:transparent}.packers tr.us td{background:#1d4a35}.brewers tr.us td{background:#1b3a6b}
+.st{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--rule);color:inherit;text-decoration:none}
+.st .big{font-size:30px;white-space:nowrap}.st:hover b{text-decoration:underline}
+.sum{background:var(--tint);padding:22px 24px;margin-bottom:36px;display:flex;flex-wrap:wrap;gap:8px 36px;align-items:center}
+.sum .big{font-size:56px}.sum p{margin:0;flex:1 1 300px;max-width:65ch}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px 32px}
+.news li{border-top:3px solid var(--ink);padding-top:10px}.news a{font-weight:700;font-size:18px;line-height:1.25;display:block;margin-bottom:8px}.news p{margin:6px 0}
+.vid a{display:flex;gap:14px;align-items:center;padding:12px 0;min-height:60px;border-top:1px solid var(--rule);font-weight:600}
+.vid svg{flex:none;width:44px;height:32px}
+summary{cursor:pointer;padding:12px 0;font-weight:600;color:var(--link);min-height:44px}
+.note{color:var(--soft);font-size:14px;margin:10px 0 0}
+footer{border-top:1px solid var(--rule);padding-block:20px 40px;color:var(--soft);font-size:14px}
+.today{background:#f2b632;color:#2a1a00;padding:18px 22px;margin-bottom:36px}.today h2{margin-bottom:6px}.today li{padding:6px 0;font-size:18px}.today b{font-weight:700}.today .soon{font-size:16px;margin:8px 0 0}
+#remind{background:var(--tint)}#remind .w{padding-block:32px}#remind p{max-width:65ch;margin:0 0 16px}
+.opts{display:flex;flex-wrap:wrap;gap:12px;align-items:end}.opts label{font-weight:600;display:grid;gap:4px}
+select,.btn{font:600 16px Barlow,Arial,sans-serif;min-height:46px;padding:10px 16px;border-radius:4px;border:1px solid var(--soft);background:var(--bg);color:var(--ink)}
+.btn{background:#a4121f;border-color:#a4121f;color:#fff;text-decoration:none;cursor:pointer}
+#stale{background:#f2b632;color:#2a1a00;padding:10px 14px;margin:0 0 24px;font-weight:600}
+@media(max-width:480px){.g{grid-template-columns:94px minmax(0,1fr) auto;gap:2px 10px}.net{max-width:88px}}
+</style>
+<nav aria-label="Teams"><div class="w" id="tabs">
+<a href="#all">All teams</a><a href="#packers">Packers</a><a href="#football">Badger football</a><a href="#basketball">Badger basketball</a><a href="#volleyball">Badger volleyball</a><a href="#brewers">Brewers</a></div></nav>
+<main class="w"><p id="stale" hidden></p><div id="view"></div></main>
+<section id="remind"><div class="w"><h2>Get game reminders</h2><p>Add the games to a phone or computer calendar. New games, time changes and TV networks are filled in automatically.</p>
+<div class="opts"><label for="which">Teams<select id="which"><option value="all">All five teams</option><option value="packers">Packers</option><option value="football">Badger football</option><option value="basketball">Badger basketball</option><option value="volleyball">Badger volleyball</option><option value="brewers">Brewers</option></select></label>
+<a class="btn" id="apple" href="all.ics">iPhone, iPad or Mac</a><a class="btn" id="google" href="all.ics">Google Calendar</a><button class="btn" id="copy" type="button">Copy calendar link</button></div>
+<p class="note" id="how" aria-live="polite" style="margin:16px 0 0">Apple: reminders are set for one hour before each game. If it offers to remove alerts, turn that off. Google: use a computer for this step, then set the reminder time in the new calendar’s settings.</p></div></section>
+<footer><div class="w"><span id="upd"></span> Times show in your own time zone. Networks can change, so check on game day. A fan page, not affiliated with any team or league.</div></footer>
+<script>{
+const $=i=>document.getElementById(i),IDS=['packers','football','basketball','volleyball','brewers'];
+let T={},ready=false;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https:\/\//.test(u||'')?esc(u):'#all';
+const list=x=>Array.isArray(x)?x:[];
+// t: ISO time with offset. d: YYYY-MM-DD when the time is not announced.
+const when=g=>g.t?new Date(g.t):new Date(String(g.d)+'T12:00:00');
+const H=36e5,done=g=>!!g.res||Date.now()>+when(g)+(g.t?4:14)*H;
+const day=d=>d.toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'});
+const clock=g=>g.t?when(g).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}):'Time TBA';
+const short=s=>new Date(s).toLocaleDateString([],{month:'short',day:'numeric'});
+const vs=g=>(g.at==='away'?'at ':'vs. ')+g.opp;
+const tag=t=>`<span class="tag ${t.id}">${esc(t.short)}</span>`;
+const teams=()=>IDS.map(i=>T[i]).filter(Boolean);
+const games=ts=>ts.flatMap(t=>list(t.games).filter(g=>g.t||g.d).map(g=>({...g,team:t})));
+const up=ts=>games(ts).filter(g=>!done(g)).sort((a,b)=>when(a)-when(b));
+const past=ts=>games(ts).filter(done).sort((a,b)=>when(b)-when(a));
+const row=(g,all)=>`<li class="g"><time>${esc(day(when(g)))}<small>${done(g)?'':esc(clock(g))}</small></time><div><b>${esc(vs(g))}</b>${all?' '+tag(g.team):''}${g.note?`<small>${esc(g.note)}</small>`:''}</div>${
+ done(g)?`<span class="net ${g.res==='W'?'W':'L'}">${g.res?esc(g.res+' '+g.score):'Score coming'}</span>`:g.net?`<span class="net">${esc(g.net)}</span>`:'<span class="net no">Network TBA</span>'}</li>`;
+const rows=(a,all,none)=>a.length?`<ul>${a.map(g=>row(g,all)).join('')}</ul>`:`<p>${esc(none)}</p>`;
+const news=(a,all)=>`<ul class="news">${a.map(n=>`<li><a href="${url(n.url)}">${esc(n.title)}</a><span class="meta">${all?tag(n.team)+' ':''}${esc(n.source)}, ${esc(short(n.date))}</span></li>`).join('')}</ul>`;
+const vids=(a,all)=>`<ul class="vid">${a.map(v=>`<li><a href="${url(v.url)}"><svg viewBox="0 0 44 32" aria-hidden="true"><rect width="44" height="32" rx="5" fill="#a4121f"/><path d="M17 8l13 8-13 8z" fill="#fff"/></svg><span>${esc(v.title)}<span class="meta">${all?tag(v.team)+' ':''}${esc(v.source)}, ${esc(short(v.date))}</span></span></a></li>`).join('')}</ul>`;
+const mix=k=>teams().flatMap(t=>list(t[k]).map(n=>({...n,team:t}))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+const table=t=>{const s=t.standings||{};return `<div class="${t.id}"><h2>${esc(s.title)}</h2><table><thead><tr>${list(s.cols).map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${list(s.rows).map(r=>`<tr${r.us?' class="us"':''}>${list(r.c).map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>${s.note?`<p class="note">${esc(s.note)}</p>`:''}</div>`};
+const line=g=>`<li><b>${esc(g.team.short)} ${esc(vs(g))}</b>, ${g.res?esc(g.res+' '+g.score):`${esc(clock(g))}, ${esc(g.net||'network TBA')}`}</li>`;
+const on=n=>{const d=new Date();d.setDate(d.getDate()+n);return games(teams()).filter(g=>when(g).toDateString()===d.toDateString()).sort((a,b)=>when(a)-when(b))};
+const today=()=>{const a=on(0),b=on(1);document.title=(a.some(g=>!g.res)?'Game today | ':'')+'Badger State Game Day';if(!a.length&&!b.length)return '';
+ return `<section class="today"><h2>${a.length?'It’s game day':'Games tomorrow'}</h2><ul>${(a.length?a:b).map(line).join('')}</ul>${a.length&&b.length?`<p class="soon">Tomorrow: ${b.map(g=>esc(`${g.team.short} ${vs(g)}, ${clock(g)}`)).join('; ')}</p>`:''}</section>`};
+const all=()=>{const ts=teams(),p=past(ts).filter(g=>g.res).slice(0,5);return today()+`<div class="cols"><section><h2>Coming up</h2>${rows(up(ts).slice(0,10),1,'No games on the calendar yet.')}</section><section><h2>Where they stand</h2>${ts.map(t=>`<a class="st" href="#${t.id}"><span><b>${esc(t.name)}</b><small class="meta">${esc(t.place)}</small></span><span class="big">${esc(t.record)}</span></a>`).join('')}</section></div>
+<section style="margin-bottom:44px"><h2>Latest news</h2>${news(IDS.flatMap(i=>mix('news').filter(n=>n.team.id===i).slice(0,2)).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,9),1)}</section>
+<div class="cols"><section><h2>Recent results</h2>${rows(p,1,'No results yet.')}</section><section><h2>Highlights</h2>${vids(mix('highlights').slice(0,5),1)}</section></div>`};
+const team=t=>{const u=up([t]),p=past([t]);return `<div class="sum"><div><h2 style="margin:0">${esc(t.name)}</h2><div class="big">${esc(t.record)}</div></div><p><b>${esc(t.place)}</b><br>${esc(t.summary)}</p></div>
+<div class="cols"><section><h2>Schedule</h2>${rows(u.slice(0,8),0,t.off||'The next schedule has not been announced.')}${u.length>8?`<details id="later"><summary>Later games (${u.length-8})</summary>${rows(u.slice(8),0,'')}</details>`:''}<h3>Results</h3>${rows(p.slice(0,5),0,'No results yet.')}${p.length>5?`<details id="more"><summary>Earlier results (${p.length-5})</summary>${rows(p.slice(5),0,'')}</details>`:''}</section><section>${table(t)}</section></div>
+<div class="cols"><section><h2>News</h2>${news(list(t.news),0)}</section><section><h2>Highlights</h2>${vids(list(t.highlights),0)}</section></div>`};
+const hero=()=>{const cur=T[location.hash.slice(1)],g=up(cur?[cur]:teams())[0];if(!g){$('next').innerHTML=`<p>${cur?esc(cur.name):''}</p><div class="big">${cur?'Off season':'No games scheduled'}</div><p>${esc(cur?.off||'')}</p>`;return}
+ const ms=when(g)-Date.now(),hr=ms/H,dd=Math.round((new Date(when(g)).setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);
+ const s=g.t&&ms<=0?'On now':g.t&&hr<1?`Starts in ${Math.max(1,Math.round(hr*60))} min`:dd<=0?'Today':dd===1?'Tomorrow':`In ${dd} days`;
+ $('next').innerHTML=`<p><b>${s}</b>, ${esc(day(when(g)))}, ${esc(clock(g))}</p><div class="big">${esc(g.team.name)} ${esc(vs(g))}</div><p><span class="tv">${esc(g.net||'Network TBA')}</span>${esc(g.note||'')}</p>`};
+const draw=()=>{const id=T[location.hash.slice(1)]?location.hash.slice(1):'all';
+ document.querySelectorAll('#tabs a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(!ready)return;const open=['more','later'].filter(i=>$(i)?.open);hero();
+ $('view').innerHTML=id==='all'?all():team(T[id]);open.forEach(i=>{if($(i))$(i).open=true});
+ const at=Math.min(...teams().map(t=>+new Date(t.updated)||0)),old=Date.now()-at>864e5;
+ $('upd').textContent=at?`Updated ${new Date(at).toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}.`:'';
+ $('stale').hidden=!old;$('stale').textContent=old?`This page was last updated ${new Date(at).toLocaleDateString([],{month:'long',day:'numeric'})}, so scores and times may be out of date.`:''};
+const say=(h,p)=>{if(!ready)$('next').innerHTML=`<div class="big">${h}</div><p>${p}</p>`};
+addEventListener('hashchange',()=>{draw();if(ready&&$('tabs').getBoundingClientRect().top<=0)scrollTo(0,document.querySelector('header').offsetHeight);document.querySelector('#tabs [aria-current]')?.scrollIntoView({block:'nearest',inline:'center'})});
+let shown=new Date().toDateString();setInterval(()=>{if(!ready)return;const d=new Date().toDateString();if(d!==shown){shown=d;draw()}else hero()},6e4);
+const cal=()=>{const u=new URL($('which').value+'.ics',location.href.split('#')[0]).href,w=u.replace(/^https?:/,'webcal:');$('apple').href=w;$('google').href='https://calendar.google.com/calendar/r?cid='+encodeURIComponent(w);return u};
+$('which').addEventListener('change',cal);cal();
+$('copy').addEventListener('click',()=>{const u=cal();navigator.clipboard.writeText(u).then(()=>$('copy').textContent='Copied',()=>$('how').textContent=u);setTimeout(()=>$('copy').textContent='Copy calendar link',2500)});draw();
+let seen='';
+const load=async()=>{try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const x=await r.text();if(x===seen)return;const j=JSON.parse(x);seen=x;T={};for(const i of IDS)if(j.teams?.[i])T[i]={...j.teams[i],id:i};ready=true;draw()}catch{say('Couldn’t load the games','Check your connection, then reload the page.')}};
+load();setInterval(load,6e5);document.addEventListener('visibilitychange',()=>document.hidden||load());
+}</script></body></html>

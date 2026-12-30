@@ -1,0 +1,1543 @@
+{
+ "updated": "2026-12-30T02:00:00Z",
+ "teams": {
+  "packers": {
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "record": "8-7",
+   "place": "4th in the NFC North, 9th in the NFC",
+   "summary": "To reach the playoffs, Green Bay must win its last two games and Seattle must lose both of its own.",
+   "off": "The next schedule comes out in the spring.",
+   "games": [
+    {
+     "d": "2026-09-13",
+     "at": "away",
+     "opp": "Minnesota Vikings",
+     "res": "L",
+     "score": "22-39",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-20",
+     "at": "away",
+     "opp": "New York Jets",
+     "res": "W",
+     "score": "20-17",
+     "note": "Overtime",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-24",
+     "at": "home",
+     "opp": "Atlanta Falcons",
+     "res": "L",
+     "score": "14-35",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-04",
+     "at": "away",
+     "opp": "Tampa Bay Buccaneers",
+     "res": "W",
+     "score": "17-14",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-11",
+     "at": "home",
+     "opp": "Chicago Bears",
+     "res": "W",
+     "score": "31-7",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-18",
+     "at": "home",
+     "opp": "Dallas Cowboys",
+     "res": "W",
+     "score": "23-13",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-25",
+     "at": "away",
+     "opp": "Detroit Lions",
+     "res": "L",
+     "score": "17-20",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-29",
+     "at": "home",
+     "opp": "Carolina Panthers",
+     "res": "W",
+     "score": "27-19",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-08",
+     "at": "away",
+     "opp": "New England Patriots",
+     "res": "W",
+     "score": "45-27",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-15",
+     "at": "home",
+     "opp": "Minnesota Vikings",
+     "res": "L",
+     "score": "10-30",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-25",
+     "at": "away",
+     "opp": "Los Angeles Rams",
+     "res": "L",
+     "score": "13-26",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-06",
+     "at": "away",
+     "opp": "New Orleans Saints",
+     "res": "W",
+     "score": "33-20",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-13",
+     "at": "home",
+     "opp": "Buffalo Bills",
+     "res": "L",
+     "score": "37-40",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-20",
+     "at": "home",
+     "opp": "Miami Dolphins",
+     "res": "W",
+     "score": "28-7",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-25",
+     "at": "away",
+     "opp": "Chicago Bears",
+     "res": "L",
+     "score": "19-21",
+     "s": 2026
+    },
+    {
+     "t": "2027-01-04T20:15:00-05:00",
+     "at": "home",
+     "opp": "Houston Texans",
+     "net": "ESPN / ABC",
+     "note": "Monday Night Football, Lambeau Field",
+     "s": 2026
+    },
+    {
+     "d": "2027-01-10",
+     "at": "home",
+     "opp": "Detroit Lions",
+     "note": "Last regular season game. The NFL has yet to confirm the day, time and network.",
+     "s": 2026
+    }
+   ],
+   "standings": {
+    "title": "NFC North",
+    "cols": [
+     "",
+     "Team",
+     "W-L"
+    ],
+    "note": "Chicago and Detroit have clinched playoff spots.",
+    "rows": [
+     {
+      "c": [
+       "1",
+       "Chicago Bears",
+       "12-3"
+      ]
+     },
+     {
+      "c": [
+       "2",
+       "Detroit Lions",
+       "12-3"
+      ]
+     },
+     {
+      "c": [
+       "3",
+       "Minnesota Vikings",
+       "10-5"
+      ]
+     },
+     {
+      "c": [
+       "4",
+       "Green Bay Packers",
+       "8-7"
+      ],
+      "us": true
+     }
+    ]
+   },
+   "news": [
+    {
+     "title": "Packers could be out before Monday’s kickoff",
+     "source": "Packers.com",
+     "date": "2026-12-28T17:00:00Z",
+     "url": "https://www.packers.com/news/regardless-of-playoff-chances-packers-expecting-dogfight-vs-texans-dec-28-2026"
+    },
+    {
+     "title": "The playoff math: about a 6% chance",
+     "source": "WTAQ",
+     "date": "2026-12-28T17:00:00Z",
+     "url": "https://wtaq.com/2026/12/28/packers-path-to-playoffs-isnt-easy/"
+    },
+    {
+     "title": "How to watch Packers vs. Texans",
+     "source": "Packers.com",
+     "date": "2026-12-29T17:00:00Z",
+     "url": "https://www.packers.com/news/packers-vs-texans-how-to-watch-stream-listen-week-17-2026-season"
+    }
+   ],
+   "highlights": [
+    {
+     "title": "Packers at Bears, Christmas Day",
+     "source": "Packers.com video",
+     "date": "2026-12-25T17:00:00Z",
+     "url": "https://www.packers.com/video/"
+    },
+    {
+     "title": "Packers at Bears, extended highlights",
+     "source": "YouTube",
+     "date": "2026-12-25T17:00:00Z",
+     "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
+    }
+   ],
+   "updated": "2026-12-29T21:00:00-05:00",
+   "id": "packers"
+  },
+  "football": {
+   "name": "Wisconsin football",
+   "short": "Badger football",
+   "record": "8-4",
+   "place": "6-3 in the Big Ten, ranked No. 25",
+   "summary": "The Badgers doubled last season’s four wins and finish against No. 14 Oklahoma in the Citrus Bowl.",
+   "off": "The season is over. The next one starts around Labor Day.",
+   "games": [
+    {
+     "d": "2026-09-06",
+     "at": "neutral",
+     "opp": "Notre Dame",
+     "res": "L",
+     "score": "13-41",
+     "note": "Lambeau Field, Green Bay",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-12",
+     "at": "home",
+     "opp": "Western Illinois",
+     "res": "W",
+     "score": "36-9",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-19",
+     "at": "home",
+     "opp": "Eastern Michigan",
+     "res": "W",
+     "score": "54-10",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-26",
+     "at": "away",
+     "opp": "Penn State",
+     "res": "W",
+     "score": "24-20",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-03",
+     "at": "home",
+     "opp": "Michigan State",
+     "res": "W",
+     "score": "31-3",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-17",
+     "at": "away",
+     "opp": "UCLA",
+     "res": "L",
+     "score": "7-17",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-24",
+     "at": "home",
+     "opp": "USC",
+     "res": "W",
+     "score": "24-7",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-31",
+     "at": "away",
+     "opp": "Iowa",
+     "res": "L",
+     "score": "0-30",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-07",
+     "at": "home",
+     "opp": "Rutgers",
+     "res": "W",
+     "score": "31-10",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-14",
+     "at": "away",
+     "opp": "Maryland",
+     "res": "L",
+     "score": "21-24",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-21",
+     "at": "away",
+     "opp": "Purdue",
+     "res": "W",
+     "score": "42-10",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-27",
+     "at": "home",
+     "opp": "Minnesota",
+     "res": "W",
+     "score": "28-5",
+     "s": 2026
+    },
+    {
+     "t": "2027-01-02T12:00:00-05:00",
+     "at": "neutral",
+     "opp": "No. 14 Oklahoma",
+     "net": "ABC",
+     "note": "Citrus Bowl, Orlando",
+     "s": 2026
+    }
+   ],
+   "standings": {
+    "title": "Big Ten football",
+    "cols": [
+     "",
+     "Team",
+     "Big Ten",
+     "Overall"
+    ],
+    "note": "",
+    "rows": [
+     {
+      "c": [
+       "1",
+       "Indiana",
+       "7-2",
+       "11-3"
+      ]
+     },
+     {
+      "c": [
+       "2",
+       "UCLA",
+       "7-2",
+       "10-3"
+      ]
+     },
+     {
+      "c": [
+       "3",
+       "Iowa",
+       "7-2",
+       "11-2"
+      ]
+     },
+     {
+      "c": [
+       "4",
+       "Oregon",
+       "6-3",
+       "8-4"
+      ]
+     },
+     {
+      "c": [
+       "5",
+       "Wisconsin",
+       "6-3",
+       "8-4"
+      ],
+      "us": true
+     },
+     {
+      "c": [
+       "6",
+       "USC",
+       "6-3",
+       "9-3"
+      ]
+     },
+     {
+      "c": [
+       "7",
+       "Ohio State",
+       "6-3",
+       "8-4"
+      ]
+     },
+     {
+      "c": [
+       "8",
+       "Washington",
+       "5-4",
+       "9-4"
+      ]
+     },
+     {
+      "c": [
+       "9",
+       "Northwestern",
+       "4-5",
+       "8-5"
+      ]
+     },
+     {
+      "c": [
+       "10",
+       "Penn State",
+       "4-5",
+       "7-5"
+      ]
+     },
+     {
+      "c": [
+       "11",
+       "Illinois",
+       "4-5",
+       "7-6"
+      ]
+     },
+     {
+      "c": [
+       "12",
+       "Minnesota",
+       "4-5",
+       "6-7"
+      ]
+     },
+     {
+      "c": [
+       "13",
+       "Nebraska",
+       "4-5",
+       "7-5"
+      ]
+     },
+     {
+      "c": [
+       "14",
+       "Michigan",
+       "3-6",
+       "6-6"
+      ]
+     },
+     {
+      "c": [
+       "15",
+       "Michigan State",
+       "2-7",
+       "4-8"
+      ]
+     },
+     {
+      "c": [
+       "16",
+       "Rutgers",
+       "2-7",
+       "3-9"
+      ]
+     },
+     {
+      "c": [
+       "17",
+       "Maryland",
+       "2-7",
+       "4-8"
+      ]
+     },
+     {
+      "c": [
+       "18",
+       "Purdue",
+       "2-7",
+       "3-9"
+      ]
+     }
+    ]
+   },
+   "news": [
+    {
+     "title": "Wisconsin draws Oklahoma in the Citrus Bowl",
+     "source": "News 9",
+     "date": "2026-12-06T17:00:00Z",
+     "url": "https://www.news9.com/sports/university-of-oklahoma/oklahoma-sooners-wisconsin-citrus-bowl-2026-kickoff-time-how-to-watch"
+    },
+    {
+     "title": "Citrus Bowl guide, with Colton Joseph staying",
+     "source": "Badger of Honor",
+     "date": "2026-12-26T17:00:00Z",
+     "url": "https://badgerofhonor.com/wisconsin-vs-oklahoma-in-the-citrus-bowl-guide-how-to-watch-odds-series-history-etc"
+    }
+   ],
+   "highlights": [
+    {
+     "title": "Badgers beat Minnesota, 28-5",
+     "source": "Wisconsin Badgers on YouTube",
+     "date": "2026-11-27T17:00:00Z",
+     "url": "https://www.youtube.com/@WisconsinBadgers/featured"
+    },
+    {
+     "title": "Minnesota at Wisconsin, game highlights",
+     "source": "YouTube",
+     "date": "2026-11-27T17:00:00Z",
+     "url": "https://www.youtube.com/watch?v=YfcNhpJBh9Y"
+    }
+   ],
+   "updated": "2026-12-29T21:00:00-05:00",
+   "id": "football"
+  },
+  "basketball": {
+   "name": "Wisconsin men’s basketball",
+   "short": "Badger basketball",
+   "record": "8-5",
+   "place": "1-1 in the Big Ten",
+   "summary": "Two straight wins, over Auburn and Purdue Fort Wayne, ended a three-game skid. Big Ten play resumes January 2 against Illinois.",
+   "off": "The next schedule comes out in the fall.",
+   "games": [
+    {
+     "d": "2026-11-02",
+     "at": "home",
+     "opp": "Denver",
+     "res": "W",
+     "score": "75-68",
+     "s": 2027
+    },
+    {
+     "d": "2026-11-06",
+     "at": "home",
+     "opp": "Delaware",
+     "res": "W",
+     "score": "73-64",
+     "s": 2027
+    },
+    {
+     "d": "2026-11-10",
+     "at": "home",
+     "opp": "Fairfield",
+     "res": "W",
+     "score": "89-42",
+     "s": 2027
+    },
+    {
+     "d": "2026-11-15",
+     "at": "home",
+     "opp": "Coastal Carolina",
+     "res": "W",
+     "score": "89-81",
+     "s": 2027
+    },
+    {
+     "d": "2026-11-19",
+     "at": "neutral",
+     "opp": "Seton Hall",
+     "res": "L",
+     "score": "69-74",
+     "s": 2027
+    },
+    {
+     "d": "2026-11-20",
+     "at": "neutral",
+     "opp": "Murray State",
+     "res": "L",
+     "score": "53-70",
+     "s": 2027
+    },
+    {
+     "d": "2026-11-25",
+     "at": "home",
+     "opp": "Northeastern",
+     "res": "W",
+     "score": "91-54",
+     "s": 2027
+    },
+    {
+     "d": "2026-12-01",
+     "at": "away",
+     "opp": "Northwestern",
+     "res": "W",
+     "score": "82-73",
+     "s": 2027
+    },
+    {
+     "d": "2026-12-05",
+     "at": "away",
+     "opp": "Marquette",
+     "res": "L",
+     "score": "52-85",
+     "s": 2027
+    },
+    {
+     "d": "2026-12-08",
+     "at": "home",
+     "opp": "Purdue",
+     "res": "L",
+     "score": "62-65",
+     "s": 2027
+    },
+    {
+     "d": "2026-12-12",
+     "at": "neutral",
+     "opp": "Villanova",
+     "res": "L",
+     "score": "52-60",
+     "note": "Philadelphia",
+     "s": 2027
+    },
+    {
+     "d": "2026-12-19",
+     "at": "neutral",
+     "opp": "Auburn",
+     "res": "W",
+     "score": "74-60",
+     "note": "Nashville",
+     "s": 2027
+    },
+    {
+     "d": "2026-12-22",
+     "at": "home",
+     "opp": "Purdue Fort Wayne",
+     "res": "W",
+     "score": "71-40",
+     "s": 2027
+    },
+    {
+     "t": "2026-12-30T20:00:00-05:00",
+     "at": "home",
+     "opp": "Colorado State",
+     "net": "BTN",
+     "note": "Kohl Center",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-02T20:00:00-05:00",
+     "at": "home",
+     "opp": "Illinois",
+     "net": "FOX",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-06T20:30:00-05:00",
+     "at": "away",
+     "opp": "Iowa",
+     "net": "FS1",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-09T12:00:00-05:00",
+     "at": "home",
+     "opp": "Minnesota",
+     "net": "BTN",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-13T19:00:00-05:00",
+     "at": "home",
+     "opp": "Penn State",
+     "net": "BTN",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-16T18:00:00-05:00",
+     "at": "away",
+     "opp": "USC",
+     "net": "FS1",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-19T22:30:00-05:00",
+     "at": "away",
+     "opp": "UCLA",
+     "net": "FS1",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-23T14:00:00-05:00",
+     "at": "home",
+     "opp": "Washington",
+     "net": "BTN",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-26T19:00:00-05:00",
+     "at": "away",
+     "opp": "Maryland",
+     "net": "Peacock",
+     "s": 2027
+    },
+    {
+     "t": "2027-01-31T13:00:00-05:00",
+     "at": "away",
+     "opp": "Minnesota",
+     "net": "FS1",
+     "s": 2027
+    },
+    {
+     "t": "2027-02-03T20:30:00-05:00",
+     "at": "home",
+     "opp": "Oregon",
+     "net": "BTN",
+     "s": 2027
+    },
+    {
+     "d": "2027-02-06",
+     "at": "home",
+     "opp": "Michigan",
+     "net": "FOX",
+     "s": 2027
+    },
+    {
+     "t": "2027-02-09T20:30:00-05:00",
+     "at": "away",
+     "opp": "Ohio State",
+     "net": "FS1",
+     "s": 2027
+    },
+    {
+     "t": "2027-02-13T12:00:00-05:00",
+     "at": "away",
+     "opp": "Rutgers",
+     "net": "BTN",
+     "s": 2027
+    },
+    {
+     "t": "2027-02-19T20:00:00-05:00",
+     "at": "home",
+     "opp": "Indiana",
+     "net": "FS1",
+     "s": 2027
+    },
+    {
+     "t": "2027-02-24T20:30:00-05:00",
+     "at": "home",
+     "opp": "Iowa",
+     "net": "FS1",
+     "s": 2027
+    },
+    {
+     "t": "2027-02-28T13:30:00-05:00",
+     "at": "away",
+     "opp": "Illinois",
+     "net": "CBS",
+     "s": 2027
+    },
+    {
+     "t": "2027-03-03T20:30:00-05:00",
+     "at": "home",
+     "opp": "Nebraska",
+     "net": "BTN",
+     "s": 2027
+    },
+    {
+     "t": "2027-03-06T15:45:00-05:00",
+     "at": "away",
+     "opp": "Michigan State",
+     "net": "CBS",
+     "s": 2027
+    }
+   ],
+   "standings": {
+    "title": "Big Ten men’s basketball",
+    "cols": [
+     "",
+     "Team",
+     "Big Ten",
+     "Overall"
+    ],
+    "note": "",
+    "rows": [
+     {
+      "c": [
+       "1",
+       "Indiana",
+       "2-0",
+       "14-0"
+      ]
+     },
+     {
+      "c": [
+       "2",
+       "USC",
+       "2-0",
+       "13-1"
+      ]
+     },
+     {
+      "c": [
+       "3",
+       "Michigan State",
+       "2-0",
+       "12-1"
+      ]
+     },
+     {
+      "c": [
+       "4",
+       "UCLA",
+       "2-0",
+       "12-1"
+      ]
+     },
+     {
+      "c": [
+       "5",
+       "Illinois",
+       "2-0",
+       "11-1"
+      ]
+     },
+     {
+      "c": [
+       "6",
+       "Iowa",
+       "1-1",
+       "9-4"
+      ]
+     },
+     {
+      "c": [
+       "7",
+       "Maryland",
+       "1-1",
+       "7-7"
+      ]
+     },
+     {
+      "c": [
+       "8",
+       "Rutgers",
+       "1-1",
+       "9-4"
+      ]
+     },
+     {
+      "c": [
+       "9",
+       "Ohio State",
+       "1-1",
+       "8-6"
+      ]
+     },
+     {
+      "c": [
+       "10",
+       "Purdue",
+       "1-1",
+       "8-6"
+      ]
+     },
+     {
+      "c": [
+       "11",
+       "Nebraska",
+       "1-1",
+       "12-1"
+      ]
+     },
+     {
+      "c": [
+       "12",
+       "Michigan",
+       "1-1",
+       "8-5"
+      ]
+     },
+     {
+      "c": [
+       "13",
+       "Wisconsin",
+       "1-1",
+       "8-5"
+      ],
+      "us": true
+     },
+     {
+      "c": [
+       "14",
+       "Minnesota",
+       "0-2",
+       "9-4"
+      ]
+     },
+     {
+      "c": [
+       "15",
+       "Penn State",
+       "0-2",
+       "9-5"
+      ]
+     },
+     {
+      "c": [
+       "16",
+       "Oregon",
+       "0-2",
+       "8-5"
+      ]
+     },
+     {
+      "c": [
+       "17",
+       "Washington",
+       "0-2",
+       "8-6"
+      ]
+     },
+     {
+      "c": [
+       "18",
+       "Northwestern",
+       "0-2",
+       "6-7"
+      ]
+     }
+    ]
+   },
+   "news": [
+    {
+     "title": "Badgers rout Purdue Fort Wayne, 71-40",
+     "source": "Yahoo Sports",
+     "date": "2026-12-22T17:00:00Z",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-basketball-vs-purdue-fort-223535210.html"
+    },
+    {
+     "title": "Wisconsin handles Auburn in Nashville",
+     "source": "UW Athletics",
+     "date": "2026-12-19T17:00:00Z",
+     "url": "https://uwbadgers.com/news/2026/12/20/mens-basketball-wisconsin-bounces-back-against-auburn-winning-74-60"
+    }
+   ],
+   "highlights": [
+    {
+     "title": "Purdue Fort Wayne at Wisconsin",
+     "source": "YouTube",
+     "date": "2026-12-22T17:00:00Z",
+     "url": "https://www.youtube.com/watch?v=cErHcAd0vyg"
+    },
+    {
+     "title": "Auburn vs. Wisconsin",
+     "source": "YouTube",
+     "date": "2026-12-19T17:00:00Z",
+     "url": "https://www.youtube.com/watch?v=p6IkkR6-XFU"
+    }
+   ],
+   "updated": "2026-12-29T21:00:00-05:00",
+   "id": "basketball"
+  },
+  "volleyball": {
+   "name": "Wisconsin volleyball",
+   "short": "Badger volleyball",
+   "record": "26-9",
+   "place": "14-3 in the Big Ten, tied for 2nd",
+   "summary": "The Badgers upset top-seeded Kentucky to reach the Final Four, where Pittsburgh beat them in four sets.",
+   "off": "The season is over. The next one starts in late August, and its schedule isn’t out yet.",
+   "games": [
+    {
+     "d": "2026-08-21",
+     "at": "neutral",
+     "opp": "Kentucky",
+     "res": "L",
+     "score": "0-3",
+     "s": 2026
+    },
+    {
+     "d": "2026-08-22",
+     "at": "neutral",
+     "opp": "Louisville",
+     "res": "W",
+     "score": "3-0",
+     "s": 2026
+    },
+    {
+     "d": "2026-08-28",
+     "at": "neutral",
+     "opp": "Stanford",
+     "res": "L",
+     "score": "1-3",
+     "s": 2026
+    },
+    {
+     "d": "2026-08-30",
+     "at": "away",
+     "opp": "Pittsburgh",
+     "res": "L",
+     "score": "0-3",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-02",
+     "at": "home",
+     "opp": "Florida",
+     "res": "W",
+     "score": "3-2",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-03",
+     "at": "home",
+     "opp": "Auburn",
+     "res": "W",
+     "score": "3-0",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-11",
+     "at": "away",
+     "opp": "Texas A&M",
+     "res": "W",
+     "score": "3-2",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-13",
+     "at": "away",
+     "opp": "Texas",
+     "res": "L",
+     "score": "1-3",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-17",
+     "at": "home",
+     "opp": "Marquette",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-18",
+     "at": "home",
+     "opp": "Milwaukee",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-24",
+     "at": "home",
+     "opp": "Oregon",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-09-27",
+     "at": "away",
+     "opp": "Purdue",
+     "res": "W",
+     "score": "3-0",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-01",
+     "at": "home",
+     "opp": "Indiana",
+     "res": "W",
+     "score": "3-2",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-04",
+     "at": "away",
+     "opp": "Minnesota",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-08",
+     "at": "away",
+     "opp": "Illinois",
+     "res": "W",
+     "score": "3-0",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-10",
+     "at": "away",
+     "opp": "Nebraska",
+     "res": "L",
+     "score": "0-3",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-16",
+     "at": "home",
+     "opp": "Maryland",
+     "res": "W",
+     "score": "3-0",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-18",
+     "at": "away",
+     "opp": "Iowa",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-23",
+     "at": "home",
+     "opp": "Washington",
+     "res": "L",
+     "score": "2-3",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-25",
+     "at": "home",
+     "opp": "Michigan",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-10-30",
+     "at": "away",
+     "opp": "USC",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-01",
+     "at": "away",
+     "opp": "UCLA",
+     "res": "W",
+     "score": "3-0",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-05",
+     "at": "home",
+     "opp": "Michigan State",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-08",
+     "at": "home",
+     "opp": "Penn State",
+     "res": "L",
+     "score": "2-3",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-12",
+     "at": "away",
+     "opp": "Rutgers",
+     "res": "W",
+     "score": "3-0",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-13",
+     "at": "away",
+     "opp": "Ohio State",
+     "res": "W",
+     "score": "3-1",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-17",
+     "at": "home",
+     "opp": "Northwestern",
+     "res": "W",
+     "score": "3-0",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-22",
+     "at": "neutral",
+     "opp": "Michigan State",
+     "res": "W",
+     "score": "3-1",
+     "note": "Big Ten Tournament",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-24",
+     "at": "neutral",
+     "opp": "Penn State",
+     "res": "W",
+     "score": "3-1",
+     "note": "Big Ten Tournament",
+     "s": 2026
+    },
+    {
+     "d": "2026-11-25",
+     "at": "neutral",
+     "opp": "Nebraska",
+     "res": "L",
+     "score": "0-3",
+     "note": "Big Ten Tournament final",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-03",
+     "at": "home",
+     "opp": "New Hampshire",
+     "res": "W",
+     "score": "3-0",
+     "note": "NCAA first round",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-04",
+     "at": "home",
+     "opp": "Creighton",
+     "res": "W",
+     "score": "3-2",
+     "note": "NCAA second round",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-11",
+     "at": "neutral",
+     "opp": "Indiana",
+     "res": "W",
+     "score": "3-0",
+     "note": "NCAA regional semifinal",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-13",
+     "at": "neutral",
+     "opp": "Kentucky",
+     "res": "W",
+     "score": "3-1",
+     "note": "NCAA regional final",
+     "s": 2026
+    },
+    {
+     "d": "2026-12-17",
+     "at": "neutral",
+     "opp": "Pittsburgh",
+     "res": "L",
+     "score": "1-3",
+     "note": "NCAA national semifinal, San Antonio",
+     "s": 2026
+    }
+   ],
+   "standings": {
+    "title": "Big Ten volleyball, top four",
+    "cols": [
+     "",
+     "Team",
+     "Big Ten",
+     "Overall"
+    ],
+    "note": "Final 2026 standings.",
+    "rows": [
+     {
+      "c": [
+       "1",
+       "Nebraska",
+       "17-0",
+       "34-1"
+      ]
+     },
+     {
+      "c": [
+       "T2",
+       "Oregon",
+       "14-3",
+       "–"
+      ]
+     },
+     {
+      "c": [
+       "T2",
+       "Penn State",
+       "14-3",
+       "27-7"
+      ]
+     },
+     {
+      "c": [
+       "T2",
+       "Wisconsin",
+       "14-3",
+       "26-9"
+      ],
+      "us": true
+     }
+    ],
+    "season": 2026
+   },
+   "news": [
+    {
+     "title": "Badgers land All-American Ksenia Rakhmanchik",
+     "source": "Bucky’s 5th Quarter",
+     "date": "2026-12-24T17:00:00Z",
+     "url": "https://www.buckys5thquarter.com/wisconsin-badgers-volleyball/92159/wisconsin-badgers-volleyball-news-major-splash-transfer-portal-ksenia-rakhmanchik-big-12-player-of-year"
+    },
+    {
+     "title": "Who is back in 2027, and who is leaving",
+     "source": "Yahoo Sports",
+     "date": "2026-12-22T17:00:00Z",
+     "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-transfer-portal-tracker-151701608.html"
+    }
+   ],
+   "highlights": [
+    {
+     "title": "NCAA semifinal: Pittsburgh vs. Wisconsin",
+     "source": "YouTube",
+     "date": "2026-12-17T17:00:00Z",
+     "url": "https://www.youtube.com/watch?v=Vjp2Z23Vwp8"
+    },
+    {
+     "title": "Wisconsin beats Kentucky to reach the Final Four",
+     "source": "Yahoo Sports",
+     "date": "2026-12-13T17:00:00Z",
+     "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
+    }
+   ],
+   "updated": "2026-12-29T21:00:00-05:00",
+   "id": "volleyball"
+  },
+  "brewers": {
+   "name": "Milwaukee Brewers",
+   "short": "Brewers",
+   "record": "103-59",
+   "place": "2026 World Series champions",
+   "summary": "Milwaukee won its first title by beating Tampa Bay in five games. Owners have locked out the players since December 2, so the 2027 dates below could move.",
+   "off": "The next schedule isn’t out yet.",
+   "games": [
+    {
+     "d": "2026-10-28",
+     "at": "away",
+     "opp": "Tampa Bay Rays",
+     "res": "W",
+     "score": "4-1",
+     "note": "World Series Game 5, title clinched",
+     "s": 2026
+    },
+    {
+     "t": "2027-02-19T15:10:00-05:00",
+     "at": "home",
+     "opp": "Los Angeles Angels",
+     "note": "Spring training opener, Phoenix",
+     "s": 2027
+    },
+    {
+     "t": "2027-03-19T21:10:00-04:00",
+     "at": "home",
+     "opp": "San Diego Padres",
+     "note": "Spring training, Phoenix",
+     "s": 2027
+    },
+    {
+     "d": "2027-03-22",
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "note": "Spring training, Mesa",
+     "s": 2027
+    },
+    {
+     "d": "2027-03-23",
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "note": "Spring training, Mesa",
+     "s": 2027
+    },
+    {
+     "d": "2027-03-25",
+     "at": "home",
+     "opp": "Los Angeles Angels",
+     "note": "Opening Day, American Family Field",
+     "s": 2027
+    },
+    {
+     "d": "2027-03-27",
+     "at": "home",
+     "opp": "Los Angeles Angels",
+     "s": 2027
+    },
+    {
+     "d": "2027-03-28",
+     "at": "home",
+     "opp": "Los Angeles Angels",
+     "s": 2027
+    },
+    {
+     "d": "2027-03-29",
+     "at": "home",
+     "opp": "Atlanta Braves",
+     "s": 2027
+    },
+    {
+     "d": "2027-03-30",
+     "at": "home",
+     "opp": "Atlanta Braves",
+     "s": 2027
+    },
+    {
+     "d": "2027-03-31",
+     "at": "home",
+     "opp": "Atlanta Braves",
+     "s": 2027
+    },
+    {
+     "d": "2027-04-01",
+     "at": "away",
+     "opp": "Chicago White Sox",
+     "s": 2027
+    },
+    {
+     "d": "2027-04-03",
+     "at": "away",
+     "opp": "Chicago White Sox",
+     "s": 2027
+    },
+    {
+     "d": "2027-04-04",
+     "at": "away",
+     "opp": "Chicago White Sox",
+     "s": 2027
+    },
+    {
+     "d": "2027-04-05",
+     "at": "away",
+     "opp": "Toronto Blue Jays",
+     "s": 2027
+    },
+    {
+     "d": "2027-04-06",
+     "at": "away",
+     "opp": "Toronto Blue Jays",
+     "s": 2027
+    },
+    {
+     "d": "2027-04-07",
+     "at": "away",
+     "opp": "Toronto Blue Jays",
+     "s": 2027
+    }
+   ],
+   "standings": {
+    "title": "National League Central",
+    "cols": [
+     "",
+     "Team",
+     "W-L"
+    ],
+    "note": "Final 2026 standings.",
+    "rows": [
+     {
+      "c": [
+       "1",
+       "Milwaukee Brewers",
+       "103-59"
+      ],
+      "us": true
+     },
+     {
+      "c": [
+       "2",
+       "Chicago Cubs",
+       "89-73"
+      ]
+     },
+     {
+      "c": [
+       "3",
+       "Pittsburgh Pirates",
+       "82-80"
+      ]
+     },
+     {
+      "c": [
+       "4",
+       "St. Louis Cardinals",
+       "77-85"
+      ]
+     },
+     {
+      "c": [
+       "5",
+       "Cincinnati Reds",
+       "75-87"
+      ]
+     }
+    ]
+   },
+   "news": [
+    {
+     "title": "Baseball’s lockout is nearly a month old",
+     "source": "Yahoo Sports",
+     "date": "2026-12-29T17:00:00Z",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"
+    },
+    {
+     "title": "Brewers named Organization of the Year again",
+     "source": "Milwaukee Record",
+     "date": "2026-12-07T17:00:00Z",
+     "url": "https://milwaukeerecord.com/press-release/brewers-named-baseball-americas-2026-organization-of-the-year/"
+    },
+    {
+     "title": "Pitching depth arrives on minor league deals",
+     "source": "MLB Trade Rumors",
+     "date": "2026-12-11T17:00:00Z",
+     "url": "https://www.mlbtraderumors.com/milwaukee-brewers"
+    }
+   ],
+   "highlights": [
+    {
+     "title": "The final inning of the World Series",
+     "source": "YouTube",
+     "date": "2026-10-28T17:00:00Z",
+     "url": "https://www.youtube.com/watch?v=7q8Vl5jkkjA"
+    },
+    {
+     "title": "World Series Game 5 highlights",
+     "source": "MLB Film Room",
+     "date": "2026-10-28T17:00:00Z",
+     "url": "https://www.mlb.com/video/game/849799"
+    }
+   ],
+   "updated": "2026-12-29T21:00:00-05:00",
+   "id": "brewers"
+  }
+ }
+}
