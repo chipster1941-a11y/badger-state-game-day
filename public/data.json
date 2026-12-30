@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:40:21.836Z",
+ "updated": "2026-12-30T21:27:41.195Z",
  "teams": {
   "packers": {
    "id": "packers",
@@ -236,6 +236,30 @@
    },
    "news": [
     {
+     "title": "Packers activate EDGE Collin Oliver off injured reserve",
+     "source": "Packers.com",
+     "date": "2026-12-30T21:00:00.000Z",
+     "url": "https://www.packers.com/news/packers-activate-edge-collin-oliver-off-injured-reserve-dec-30-2026"
+    },
+    {
+     "title": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+     "source": "ESPN",
+     "date": "2026-12-30T20:33:16Z",
+     "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab"
+    },
+    {
+     "title": "Mike's Mid-Week Chat: How do the Packers attack the Texans?",
+     "source": "Packers.com",
+     "date": "2026-12-30T20:03:41.000Z",
+     "url": "https://www.packers.com/news/mike-s-mid-week-chat-how-do-the-packers-attack-the-texans-dec-30-2026"
+    },
+    {
+     "title": "Packers DT Warren Brinson 'gave us some juice'",
+     "source": "Packers.com",
+     "date": "2026-12-30T15:00:00.000Z",
+     "url": "https://www.packers.com/news/packers-dt-warren-brinson-gave-us-some-juice-dec-30-2026"
+    },
+    {
      "title": "Inbox: All the game film matters",
      "source": "Packers.com",
      "date": "2026-12-30T14:30:00.000Z",
@@ -246,30 +270,6 @@
      "source": "Packers.com",
      "date": "2026-12-29T21:41:23.000Z",
      "url": "https://www.packers.com/news/packers-vs-texans-how-to-watch-stream-listen-week-17-2026-season"
-    },
-    {
-     "title": "Packers announce roster moves | Dec. 29, 2026",
-     "source": "Packers.com",
-     "date": "2026-12-29T21:21:35.000Z",
-     "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-29-2026"
-    },
-    {
-     "title": "Packers face Texans in primetime",
-     "source": "Packers.com",
-     "date": "2026-12-29T21:09:25.000Z",
-     "url": "https://www.packers.com/news/packers-face-the-texans-in-primetime-2026-season"
-    },
-    {
-     "title": "Making the case for and against Packers keeping coach Matt LaFleur",
-     "source": "ESPN",
-     "date": "2026-12-29T13:02:01Z",
-     "url": "https://www.espn.com/nfl/story/_/id/50896778/packers-matt-lafleur-contract-fire-playoff-record"
-    },
-    {
-     "title": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
-     "source": "ESPN",
-     "date": "2026-12-28T23:57:42Z",
-     "url": "https://www.espn.com/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury"
     }
    ],
    "highlights": [
@@ -286,7 +286,7 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2026-12-30T14:40:21.836Z"
+   "updated": "2026-12-30T21:27:41.195Z"
   },
   "football": {
    "id": "football",
@@ -634,7 +634,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2026-12-30T14:40:21.836Z"
+   "updated": "2026-12-30T21:27:41.195Z"
   },
   "basketball": {
    "id": "basketball",
@@ -975,7 +975,7 @@
        "T6",
        "Nebraska",
        "1-1",
-       "12-1"
+       "13-1"
       ]
      },
      {
@@ -999,7 +999,7 @@
        "T6",
        "Michigan",
        "1-1",
-       "8-5"
+       "9-5"
       ]
      },
      {
@@ -1141,7 +1141,7 @@
      "url": "https://www.youtube.com/watch?v=p6IkkR6-XFU"
     }
    ],
-   "updated": "2026-12-30T14:40:21.836Z"
+   "updated": "2026-12-30T21:27:41.195Z"
   },
   "volleyball": {
    "id": "volleyball",
@@ -1618,7 +1618,7 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2026-12-30T14:40:21.836Z"
+   "updated": "2026-12-30T21:27:41.195Z"
   },
   "brewers": {
    "id": "brewers",
@@ -3701,7 +3701,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2026-12-30T14:40:21.836Z"
+   "updated": "2026-12-30T21:27:41.195Z"
   }
  }
 }
