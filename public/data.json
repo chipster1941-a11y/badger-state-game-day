@@ -1,149 +1,196 @@
 {
- "updated": "2026-12-30T02:00:00Z",
+ "updated": "2026-12-30T14:40:21.836Z",
  "teams": {
   "packers": {
+   "id": "packers",
    "name": "Green Bay Packers",
    "short": "Packers",
+   "off": "The next schedule usually comes out in May.",
    "record": "8-7",
-   "place": "4th in the NFC North, 9th in the NFC",
-   "summary": "To reach the playoffs, Green Bay must win its last two games and Seattle must lose both of its own.",
-   "off": "The next schedule comes out in the spring.",
+   "place": "4th in the NFC North",
+   "summary": "Last game: lost 19-21 at Chicago Bears.",
    "games": [
     {
-     "d": "2026-09-13",
+     "id": "401873275",
+     "s": 2026,
      "at": "away",
-     "opp": "Minnesota Vikings",
+     "opp": "Pittsburgh Steelers",
+     "t": "2026-08-13T23:00Z",
      "res": "L",
-     "score": "22-39",
-     "s": 2026
+     "score": "9-28",
+     "note": "Preseason"
     },
     {
-     "d": "2026-09-20",
+     "id": "401873613",
+     "s": 2026,
+     "at": "away",
+     "opp": "Denver Broncos",
+     "t": "2026-08-22T01:00Z",
+     "res": "W",
+     "score": "33-13",
+     "note": "Preseason"
+    },
+    {
+     "id": "401874102",
+     "s": 2026,
+     "at": "home",
+     "opp": "Arizona Cardinals",
+     "t": "2026-08-29T00:00Z",
+     "res": "W",
+     "score": "42-38",
+     "note": "Preseason"
+    },
+    {
+     "id": "401872927",
+     "s": 2026,
+     "at": "away",
+     "opp": "Minnesota Vikings",
+     "t": "2026-09-13T20:25Z",
+     "res": "L",
+     "score": "22-39"
+    },
+    {
+     "id": "401872936",
+     "s": 2026,
      "at": "away",
      "opp": "New York Jets",
+     "t": "2026-09-20T17:00Z",
      "res": "W",
      "score": "20-17",
-     "note": "Overtime",
-     "s": 2026
+     "note": "Overtime"
     },
     {
-     "d": "2026-09-24",
+     "id": "401872948",
+     "s": 2026,
      "at": "home",
      "opp": "Atlanta Falcons",
+     "t": "2026-09-25T00:15Z",
      "res": "L",
-     "score": "14-35",
-     "s": 2026
+     "score": "14-35"
     },
     {
-     "d": "2026-10-04",
+     "id": "401872968",
+     "s": 2026,
      "at": "away",
      "opp": "Tampa Bay Buccaneers",
+     "t": "2026-10-04T17:00Z",
      "res": "W",
-     "score": "17-14",
-     "s": 2026
+     "score": "17-14"
     },
     {
-     "d": "2026-10-11",
+     "id": "401872990",
+     "s": 2026,
      "at": "home",
      "opp": "Chicago Bears",
+     "t": "2026-10-11T17:00Z",
      "res": "W",
-     "score": "31-7",
-     "s": 2026
+     "score": "31-7"
     },
     {
-     "d": "2026-10-18",
+     "id": "401873007",
+     "s": 2026,
      "at": "home",
      "opp": "Dallas Cowboys",
+     "t": "2026-10-19T00:20Z",
      "res": "W",
-     "score": "23-13",
-     "s": 2026
+     "score": "23-13"
     },
     {
-     "d": "2026-10-25",
+     "id": "401873020",
+     "s": 2026,
      "at": "away",
      "opp": "Detroit Lions",
+     "t": "2026-10-25T20:25Z",
      "res": "L",
-     "score": "17-20",
-     "s": 2026
+     "score": "17-20"
     },
     {
-     "d": "2026-10-29",
+     "id": "401873023",
+     "s": 2026,
      "at": "home",
      "opp": "Carolina Panthers",
+     "t": "2026-10-30T00:15Z",
      "res": "W",
-     "score": "27-19",
-     "s": 2026
+     "score": "27-19"
     },
     {
-     "d": "2026-11-08",
+     "id": "401873049",
+     "s": 2026,
      "at": "away",
      "opp": "New England Patriots",
+     "t": "2026-11-08T21:25Z",
      "res": "W",
-     "score": "45-27",
-     "s": 2026
+     "score": "45-27"
     },
     {
-     "d": "2026-11-15",
+     "id": "401873060",
+     "s": 2026,
      "at": "home",
      "opp": "Minnesota Vikings",
+     "t": "2026-11-15T18:00Z",
      "res": "L",
-     "score": "10-30",
-     "s": 2026
+     "score": "10-30"
     },
     {
-     "d": "2026-11-25",
+     "id": "401873079",
+     "s": 2026,
      "at": "away",
      "opp": "Los Angeles Rams",
+     "t": "2026-11-26T01:00Z",
      "res": "L",
-     "score": "13-26",
-     "s": 2026
+     "score": "13-26"
     },
     {
-     "d": "2026-12-06",
+     "id": "401873099",
+     "s": 2026,
      "at": "away",
      "opp": "New Orleans Saints",
+     "t": "2026-12-06T18:00Z",
      "res": "W",
-     "score": "33-20",
-     "s": 2026
+     "score": "33-20"
     },
     {
-     "d": "2026-12-13",
+     "id": "401873122",
+     "s": 2026,
      "at": "home",
      "opp": "Buffalo Bills",
+     "t": "2026-12-14T01:20Z",
      "res": "L",
-     "score": "37-40",
-     "s": 2026
+     "score": "37-40"
     },
     {
-     "d": "2026-12-20",
+     "id": "401873133",
+     "s": 2026,
      "at": "home",
      "opp": "Miami Dolphins",
+     "t": "2026-12-20T18:00Z",
      "res": "W",
-     "score": "28-7",
-     "s": 2026
+     "score": "28-7"
     },
     {
-     "d": "2026-12-25",
+     "id": "401873141",
+     "s": 2026,
      "at": "away",
      "opp": "Chicago Bears",
+     "t": "2026-12-25T18:00Z",
      "res": "L",
-     "score": "19-21",
-     "s": 2026
+     "score": "19-21"
     },
     {
-     "t": "2027-01-04T20:15:00-05:00",
+     "id": "401873171",
+     "s": 2026,
      "at": "home",
      "opp": "Houston Texans",
-     "net": "ESPN / ABC",
-     "note": "Monday Night Football, Lambeau Field",
-     "s": 2026
+     "t": "2027-01-05T01:15Z",
+     "net": "ESPN"
     },
     {
-     "d": "2027-01-10",
+     "id": "401873176",
+     "s": 2026,
      "at": "home",
      "opp": "Detroit Lions",
-     "note": "Last regular season game. The NFL has yet to confirm the day, time and network.",
-     "s": 2026
+     "d": "2027-01-10",
+     "note": "Day and time to be set by the NFL (1/9 or 1/10)"
     }
    ],
    "standings": {
@@ -153,7 +200,8 @@
      "Team",
      "W-L"
     ],
-    "note": "Chicago and Detroit have clinched playoff spots.",
+    "note": "",
+    "season": 2026,
     "rows": [
      {
       "c": [
@@ -188,22 +236,40 @@
    },
    "news": [
     {
-     "title": "Packers could be out before Monday’s kickoff",
+     "title": "Inbox: All the game film matters",
      "source": "Packers.com",
-     "date": "2026-12-28T17:00:00Z",
-     "url": "https://www.packers.com/news/regardless-of-playoff-chances-packers-expecting-dogfight-vs-texans-dec-28-2026"
+     "date": "2026-12-30T14:30:00.000Z",
+     "url": "https://www.packers.com/news/inbox-all-the-game-film-matters-dec-30-2026"
     },
     {
-     "title": "The playoff math: about a 6% chance",
-     "source": "WTAQ",
-     "date": "2026-12-28T17:00:00Z",
-     "url": "https://wtaq.com/2026/12/28/packers-path-to-playoffs-isnt-easy/"
-    },
-    {
-     "title": "How to watch Packers vs. Texans",
+     "title": "Packers vs. Texans | How to watch, stream & listen | Week 17",
      "source": "Packers.com",
-     "date": "2026-12-29T17:00:00Z",
+     "date": "2026-12-29T21:41:23.000Z",
      "url": "https://www.packers.com/news/packers-vs-texans-how-to-watch-stream-listen-week-17-2026-season"
+    },
+    {
+     "title": "Packers announce roster moves | Dec. 29, 2026",
+     "source": "Packers.com",
+     "date": "2026-12-29T21:21:35.000Z",
+     "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-29-2026"
+    },
+    {
+     "title": "Packers face Texans in primetime",
+     "source": "Packers.com",
+     "date": "2026-12-29T21:09:25.000Z",
+     "url": "https://www.packers.com/news/packers-face-the-texans-in-primetime-2026-season"
+    },
+    {
+     "title": "Making the case for and against Packers keeping coach Matt LaFleur",
+     "source": "ESPN",
+     "date": "2026-12-29T13:02:01Z",
+     "url": "https://www.espn.com/nfl/story/_/id/50896778/packers-matt-lafleur-contract-fire-playoff-record"
+    },
+    {
+     "title": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
+     "source": "ESPN",
+     "date": "2026-12-28T23:57:42Z",
+     "url": "https://www.espn.com/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury"
     }
    ],
    "highlights": [
@@ -220,121 +286,136 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2026-12-29T21:00:00-05:00",
-   "id": "packers"
+   "updated": "2026-12-30T14:40:21.836Z"
   },
   "football": {
+   "id": "football",
    "name": "Wisconsin football",
    "short": "Badger football",
+   "off": "The next season starts around Labor Day.",
    "record": "8-4",
-   "place": "6-3 in the Big Ten, ranked No. 25",
-   "summary": "The Badgers doubled last season’s four wins and finish against No. 14 Oklahoma in the Citrus Bowl.",
-   "off": "The season is over. The next one starts around Labor Day.",
+   "place": "6-3 in the Big Ten, tied for 4th, ranked No. 25",
+   "summary": "Last game: won 28-5 vs. Minnesota.",
    "games": [
     {
-     "d": "2026-09-06",
+     "id": "401858438",
+     "s": 2026,
      "at": "neutral",
      "opp": "Notre Dame",
+     "t": "2026-09-06T23:30Z",
      "res": "L",
      "score": "13-41",
-     "note": "Lambeau Field, Green Bay",
-     "s": 2026
+     "note": "Green Bay"
     },
     {
-     "d": "2026-09-12",
+     "id": "401858447",
+     "s": 2026,
      "at": "home",
      "opp": "Western Illinois",
+     "t": "2026-09-12T23:15Z",
      "res": "W",
-     "score": "36-9",
-     "s": 2026
+     "score": "36-9"
     },
     {
-     "d": "2026-09-19",
+     "id": "401858460",
+     "s": 2026,
      "at": "home",
      "opp": "Eastern Michigan",
+     "t": "2026-09-19T16:30Z",
      "res": "W",
-     "score": "54-10",
-     "s": 2026
+     "score": "54-10"
     },
     {
-     "d": "2026-09-26",
+     "id": "401858466",
+     "s": 2026,
      "at": "away",
      "opp": "Penn State",
+     "t": "2026-09-26T21:00Z",
      "res": "W",
-     "score": "24-20",
-     "s": 2026
+     "score": "24-20"
     },
     {
-     "d": "2026-10-03",
+     "id": "401858479",
+     "s": 2026,
      "at": "home",
      "opp": "Michigan State",
+     "t": "2026-10-03T16:30Z",
      "res": "W",
-     "score": "31-3",
-     "s": 2026
+     "score": "31-3"
     },
     {
-     "d": "2026-10-17",
+     "id": "401858494",
+     "s": 2026,
      "at": "away",
      "opp": "UCLA",
+     "t": "2026-10-17T23:30Z",
      "res": "L",
-     "score": "7-17",
-     "s": 2026
+     "score": "7-17"
     },
     {
-     "d": "2026-10-24",
+     "id": "401858500",
+     "s": 2026,
      "at": "home",
      "opp": "USC",
+     "t": "2026-10-24T23:30Z",
      "res": "W",
-     "score": "24-7",
-     "s": 2026
+     "score": "24-7"
     },
     {
-     "d": "2026-10-31",
+     "id": "401858502",
+     "s": 2026,
      "at": "away",
      "opp": "Iowa",
+     "t": "2026-10-31T16:00Z",
      "res": "L",
      "score": "0-30",
-     "s": 2026
+     "rank": 25
     },
     {
-     "d": "2026-11-07",
+     "id": "401858517",
+     "s": 2026,
      "at": "home",
      "opp": "Rutgers",
+     "t": "2026-11-07T21:15Z",
      "res": "W",
-     "score": "31-10",
-     "s": 2026
+     "score": "31-10"
     },
     {
-     "d": "2026-11-14",
+     "id": "401858520",
+     "s": 2026,
      "at": "away",
      "opp": "Maryland",
+     "t": "2026-11-14T17:00Z",
      "res": "L",
-     "score": "21-24",
-     "s": 2026
+     "score": "21-24"
     },
     {
-     "d": "2026-11-21",
+     "id": "401858533",
+     "s": 2026,
      "at": "away",
      "opp": "Purdue",
+     "t": "2026-11-21T17:00Z",
      "res": "W",
-     "score": "42-10",
-     "s": 2026
+     "score": "42-10"
     },
     {
-     "d": "2026-11-27",
+     "id": "401858544",
+     "s": 2026,
      "at": "home",
      "opp": "Minnesota",
+     "t": "2026-11-28T00:30Z",
      "res": "W",
-     "score": "28-5",
-     "s": 2026
+     "score": "28-5"
     },
     {
-     "t": "2027-01-02T12:00:00-05:00",
+     "id": "401874432",
+     "s": 2026,
      "at": "neutral",
      "opp": "No. 14 Oklahoma",
+     "t": "2027-01-02T17:00Z",
      "net": "ABC",
-     "note": "Citrus Bowl, Orlando",
-     "s": 2026
+     "note": "Ethos Citrus Bowl, Orlando",
+     "rank": 25
     }
    ],
    "standings": {
@@ -346,26 +427,11 @@
      "Overall"
     ],
     "note": "",
+    "season": 2026,
     "rows": [
      {
       "c": [
-       "1",
-       "Indiana",
-       "7-2",
-       "11-3"
-      ]
-     },
-     {
-      "c": [
-       "2",
-       "UCLA",
-       "7-2",
-       "10-3"
-      ]
-     },
-     {
-      "c": [
-       "3",
+       "T1",
        "Iowa",
        "7-2",
        "11-2"
@@ -373,24 +439,23 @@
      },
      {
       "c": [
-       "4",
-       "Oregon",
-       "6-3",
-       "8-4"
+       "T1",
+       "Indiana",
+       "7-2",
+       "11-3"
       ]
      },
      {
       "c": [
-       "5",
-       "Wisconsin",
-       "6-3",
-       "8-4"
-      ],
-      "us": true
+       "T1",
+       "UCLA",
+       "7-2",
+       "10-3"
+      ]
      },
      {
       "c": [
-       "6",
+       "T4",
        "USC",
        "6-3",
        "9-3"
@@ -398,11 +463,28 @@
      },
      {
       "c": [
-       "7",
+       "T4",
+       "Oregon",
+       "6-3",
+       "9-4"
+      ]
+     },
+     {
+      "c": [
+       "T4",
        "Ohio State",
        "6-3",
        "8-4"
       ]
+     },
+     {
+      "c": [
+       "T4",
+       "Wisconsin",
+       "6-3",
+       "8-4"
+      ],
+      "us": true
      },
      {
       "c": [
@@ -414,7 +496,7 @@
      },
      {
       "c": [
-       "9",
+       "T9",
        "Northwestern",
        "4-5",
        "8-5"
@@ -422,7 +504,15 @@
      },
      {
       "c": [
-       "10",
+       "T9",
+       "Nebraska",
+       "4-5",
+       "7-5"
+      ]
+     },
+     {
+      "c": [
+       "T9",
        "Penn State",
        "4-5",
        "7-5"
@@ -430,7 +520,7 @@
      },
      {
       "c": [
-       "11",
+       "T9",
        "Illinois",
        "4-5",
        "7-6"
@@ -438,18 +528,10 @@
      },
      {
       "c": [
-       "12",
+       "T9",
        "Minnesota",
        "4-5",
        "6-7"
-      ]
-     },
-     {
-      "c": [
-       "13",
-       "Nebraska",
-       "4-5",
-       "7-5"
       ]
      },
      {
@@ -462,23 +544,7 @@
      },
      {
       "c": [
-       "15",
-       "Michigan State",
-       "2-7",
-       "4-8"
-      ]
-     },
-     {
-      "c": [
-       "16",
-       "Rutgers",
-       "2-7",
-       "3-9"
-      ]
-     },
-     {
-      "c": [
-       "17",
+       "T15",
        "Maryland",
        "2-7",
        "4-8"
@@ -486,8 +552,24 @@
      },
      {
       "c": [
-       "18",
+       "T15",
+       "Michigan State",
+       "2-7",
+       "4-8"
+      ]
+     },
+     {
+      "c": [
+       "T15",
        "Purdue",
+       "2-7",
+       "3-9"
+      ]
+     },
+     {
+      "c": [
+       "T15",
+       "Rutgers",
        "2-7",
        "3-9"
       ]
@@ -496,16 +578,40 @@
    },
    "news": [
     {
-     "title": "Wisconsin draws Oklahoma in the Citrus Bowl",
-     "source": "News 9",
-     "date": "2026-12-06T17:00:00Z",
-     "url": "https://www.news9.com/sports/university-of-oklahoma/oklahoma-sooners-wisconsin-citrus-bowl-2026-kickoff-time-how-to-watch"
+     "title": "A Wisconsin fan’s New Year’s Resolutions for Luke Fickell in 2027",
+     "source": "Badger of Honor",
+     "date": "2026-12-29T22:31:19.000Z",
+     "url": "https://badgerofhonor.com/a-wisconsin-fan-s-new-year-s-resolutions-for-luke-fickell-in-2027?utm_source=RSS"
+    },
+    {
+     "title": "Thomas Heiberger's portal decision creates a growing linebacker need for Wisconsin",
+     "source": "Badger of Honor",
+     "date": "2026-12-29T05:01:36.000Z",
+     "url": "https://badgerofhonor.com/thomas-heiberger-s-portal-decision-creates-a-growing-linebacker-need-for-wisconsin?utm_source=RSS"
+    },
+    {
+     "title": "Luke Fickell, Wisconsin should target EDGE Dom Nichols in Michigan's transfer portal exodus",
+     "source": "Badger of Honor",
+     "date": "2026-12-28T22:46:15.000Z",
+     "url": "https://badgerofhonor.com/luke-fickell-wisconsin-should-target-edge-dom-nichols-in-michigan-s-transfer-portal-exodus?utm_source=RSS"
+    },
+    {
+     "title": "Wisconsin Badger news: QB retentions, Andrew Rohde overseas, Braelon Allen history, and more",
+     "source": "Badger of Honor",
+     "date": "2026-12-28T15:28:23.000Z",
+     "url": "https://badgerofhonor.com/wisconsin-badger-news-qb-retentions-andrew-rohde-overseas-braelon-allen-history-and-more?utm_source=RSS"
     },
     {
      "title": "Citrus Bowl guide, with Colton Joseph staying",
      "source": "Badger of Honor",
      "date": "2026-12-26T17:00:00Z",
      "url": "https://badgerofhonor.com/wisconsin-vs-oklahoma-in-the-citrus-bowl-guide-how-to-watch-odds-series-history-etc"
+    },
+    {
+     "title": "Sources: Wisconsin, Colton Joseph reach deal for '27 season",
+     "source": "ESPN",
+     "date": "2026-12-26T16:29:42Z",
+     "url": "https://www.espn.com/college-football/story/_/id/50884502/sources-wisconsin-colton-joseph-reach-deal-27-season"
     }
    ],
    "highlights": [
@@ -520,258 +626,297 @@
      "source": "YouTube",
      "date": "2026-11-27T17:00:00Z",
      "url": "https://www.youtube.com/watch?v=YfcNhpJBh9Y"
+    },
+    {
+     "title": "Rutgers Scarlet Knights vs. Wisconsin Badgers",
+     "source": "ESPN",
+     "date": "2026-11-08T00:32:54Z",
+     "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2026-12-29T21:00:00-05:00",
-   "id": "football"
+   "updated": "2026-12-30T14:40:21.836Z"
   },
   "basketball": {
+   "id": "basketball",
    "name": "Wisconsin men’s basketball",
    "short": "Badger basketball",
+   "off": "The next season starts in early November.",
    "record": "8-5",
-   "place": "1-1 in the Big Ten",
-   "summary": "Two straight wins, over Auburn and Purdue Fort Wayne, ended a three-game skid. Big Ten play resumes January 2 against Illinois.",
-   "off": "The next schedule comes out in the fall.",
+   "place": "1-1 in the Big Ten, tied for 6th",
+   "summary": "Last game: won 71-40 vs. Purdue Fort Wayne.",
    "games": [
     {
-     "d": "2026-11-02",
+     "id": "401920893",
+     "s": 2027,
      "at": "home",
      "opp": "Denver",
+     "t": "2026-11-03T00:30Z",
      "res": "W",
-     "score": "75-68",
-     "s": 2027
+     "score": "75-68"
     },
     {
-     "d": "2026-11-06",
+     "id": "401920894",
+     "s": 2027,
      "at": "home",
      "opp": "Delaware",
+     "t": "2026-11-07T00:30Z",
      "res": "W",
-     "score": "73-64",
-     "s": 2027
+     "score": "73-64"
     },
     {
-     "d": "2026-11-10",
+     "id": "401920895",
+     "s": 2027,
      "at": "home",
      "opp": "Fairfield",
+     "t": "2026-11-11T01:30Z",
      "res": "W",
-     "score": "89-42",
-     "s": 2027
+     "score": "89-42"
     },
     {
-     "d": "2026-11-15",
+     "id": "401920896",
+     "s": 2027,
      "at": "home",
      "opp": "Coastal Carolina",
+     "t": "2026-11-16T01:00Z",
      "res": "W",
-     "score": "89-81",
-     "s": 2027
+     "score": "89-81"
     },
     {
-     "d": "2026-11-19",
+     "id": "401920888",
+     "s": 2027,
      "at": "neutral",
      "opp": "Seton Hall",
+     "t": "2026-11-20T01:30Z",
      "res": "L",
      "score": "69-74",
-     "s": 2027
+     "note": "Baha Mar Championship, Nassau"
     },
     {
-     "d": "2026-11-20",
+     "id": "401921692",
+     "s": 2027,
      "at": "neutral",
      "opp": "Murray State",
+     "t": "2026-11-21T00:00Z",
      "res": "L",
      "score": "53-70",
-     "s": 2027
+     "note": "Baha Mar Championship - Consolation, Nassau"
     },
     {
-     "d": "2026-11-25",
+     "id": "401911028",
+     "s": 2027,
      "at": "home",
      "opp": "Northeastern",
+     "t": "2026-11-26T00:00Z",
      "res": "W",
-     "score": "91-54",
-     "s": 2027
+     "score": "91-54"
     },
     {
-     "d": "2026-12-01",
+     "id": "401921876",
+     "s": 2027,
      "at": "away",
      "opp": "Northwestern",
+     "t": "2026-12-02T02:00Z",
      "res": "W",
-     "score": "82-73",
-     "s": 2027
+     "score": "82-73"
     },
     {
-     "d": "2026-12-05",
+     "id": "401909529",
+     "s": 2027,
      "at": "away",
      "opp": "Marquette",
+     "t": "2026-12-05T19:00Z",
      "res": "L",
-     "score": "52-85",
-     "s": 2027
+     "score": "52-85"
     },
     {
-     "d": "2026-12-08",
+     "id": "401921885",
+     "s": 2027,
      "at": "home",
      "opp": "Purdue",
+     "t": "2026-12-09T02:00Z",
      "res": "L",
-     "score": "62-65",
-     "s": 2027
+     "score": "62-65"
     },
     {
-     "d": "2026-12-12",
+     "id": "401920897",
+     "s": 2027,
      "at": "neutral",
      "opp": "Villanova",
+     "t": "2026-12-12T17:00Z",
      "res": "L",
      "score": "52-60",
-     "note": "Philadelphia",
-     "s": 2027
+     "note": "Philadelphia"
     },
     {
-     "d": "2026-12-19",
+     "id": "401920803",
+     "s": 2027,
      "at": "neutral",
      "opp": "Auburn",
+     "t": "2026-12-19T21:00Z",
      "res": "W",
      "score": "74-60",
-     "note": "Nashville",
-     "s": 2027
+     "note": "Bad Boy Mowers Series, Nashville"
     },
     {
-     "d": "2026-12-22",
+     "id": "401920898",
+     "s": 2027,
      "at": "home",
      "opp": "Purdue Fort Wayne",
+     "t": "2026-12-23T01:00Z",
      "res": "W",
-     "score": "71-40",
-     "s": 2027
+     "score": "71-40"
     },
     {
-     "t": "2026-12-30T20:00:00-05:00",
+     "id": "401920899",
+     "s": 2027,
      "at": "home",
      "opp": "Colorado State",
-     "net": "BTN",
-     "note": "Kohl Center",
-     "s": 2027
+     "t": "2026-12-31T01:00Z",
+     "net": "BTN"
     },
     {
-     "t": "2027-01-02T20:00:00-05:00",
+     "id": "401921836",
+     "s": 2027,
      "at": "home",
-     "opp": "Illinois",
-     "net": "FOX",
-     "s": 2027
+     "opp": "No. 1 Illinois",
+     "t": "2027-01-03T01:00Z",
+     "net": "Fox"
     },
     {
-     "t": "2027-01-06T20:30:00-05:00",
+     "id": "401921837",
+     "s": 2027,
      "at": "away",
      "opp": "Iowa",
-     "net": "FS1",
-     "s": 2027
+     "t": "2027-01-07T01:30Z",
+     "net": "FS1"
     },
     {
-     "t": "2027-01-09T12:00:00-05:00",
+     "id": "401921838",
+     "s": 2027,
      "at": "home",
      "opp": "Minnesota",
-     "net": "BTN",
-     "s": 2027
+     "t": "2027-01-09T17:00Z",
+     "net": "BTN"
     },
     {
-     "t": "2027-01-13T19:00:00-05:00",
+     "id": "401921839",
+     "s": 2027,
      "at": "home",
      "opp": "Penn State",
-     "net": "BTN",
-     "s": 2027
+     "t": "2027-01-14T00:00Z",
+     "net": "BTN"
     },
     {
-     "t": "2027-01-16T18:00:00-05:00",
+     "id": "401921860",
+     "s": 2027,
      "at": "away",
-     "opp": "USC",
-     "net": "FS1",
-     "s": 2027
+     "opp": "No. 15 USC",
+     "t": "2027-01-16T23:00Z",
+     "net": "FS1"
     },
     {
-     "t": "2027-01-19T22:30:00-05:00",
+     "id": "401921861",
+     "s": 2027,
      "at": "away",
-     "opp": "UCLA",
-     "net": "FS1",
-     "s": 2027
+     "opp": "No. 10 UCLA",
+     "t": "2027-01-20T03:30Z",
+     "net": "FS1"
     },
     {
-     "t": "2027-01-23T14:00:00-05:00",
+     "id": "401921862",
+     "s": 2027,
      "at": "home",
      "opp": "Washington",
-     "net": "BTN",
-     "s": 2027
+     "t": "2027-01-23T19:00Z",
+     "net": "BTN"
     },
     {
-     "t": "2027-01-26T19:00:00-05:00",
+     "id": "401921863",
+     "s": 2027,
      "at": "away",
      "opp": "Maryland",
-     "net": "Peacock",
-     "s": 2027
+     "t": "2027-01-27T00:00Z",
+     "net": "Peacock"
     },
     {
-     "t": "2027-01-31T13:00:00-05:00",
+     "id": "401921864",
+     "s": 2027,
      "at": "away",
      "opp": "Minnesota",
-     "net": "FS1",
-     "s": 2027
+     "t": "2027-01-31T18:00Z",
+     "net": "FS1"
     },
     {
-     "t": "2027-02-03T20:30:00-05:00",
+     "id": "401921865",
+     "s": 2027,
      "at": "home",
      "opp": "Oregon",
-     "net": "BTN",
-     "s": 2027
+     "t": "2027-02-04T01:30Z",
+     "net": "BTN"
     },
     {
-     "d": "2027-02-06",
+     "id": "401921866",
+     "s": 2027,
      "at": "home",
      "opp": "Michigan",
-     "net": "FOX",
-     "s": 2027
+     "d": "2027-02-06",
+     "net": "Fox"
     },
     {
-     "t": "2027-02-09T20:30:00-05:00",
+     "id": "401921867",
+     "s": 2027,
      "at": "away",
      "opp": "Ohio State",
-     "net": "FS1",
-     "s": 2027
+     "t": "2027-02-10T01:30Z",
+     "net": "FS1"
     },
     {
-     "t": "2027-02-13T12:00:00-05:00",
+     "id": "401921868",
+     "s": 2027,
      "at": "away",
      "opp": "Rutgers",
-     "net": "BTN",
-     "s": 2027
+     "t": "2027-02-13T17:00Z",
+     "net": "BTN"
     },
     {
-     "t": "2027-02-19T20:00:00-05:00",
+     "id": "401921796",
+     "s": 2027,
      "at": "home",
-     "opp": "Indiana",
-     "net": "FS1",
-     "s": 2027
+     "opp": "No. 13 Indiana",
+     "t": "2027-02-20T01:00Z",
+     "net": "FS1"
     },
     {
-     "t": "2027-02-24T20:30:00-05:00",
+     "id": "401921869",
+     "s": 2027,
      "at": "home",
      "opp": "Iowa",
-     "net": "FS1",
-     "s": 2027
+     "t": "2027-02-25T01:30Z",
+     "net": "FS1"
     },
     {
-     "t": "2027-02-28T13:30:00-05:00",
+     "id": "401921870",
+     "s": 2027,
      "at": "away",
-     "opp": "Illinois",
-     "net": "CBS",
-     "s": 2027
+     "opp": "No. 1 Illinois",
+     "t": "2027-02-28T18:30Z",
+     "net": "CBS"
     },
     {
-     "t": "2027-03-03T20:30:00-05:00",
+     "id": "401921871",
+     "s": 2027,
      "at": "home",
-     "opp": "Nebraska",
-     "net": "BTN",
-     "s": 2027
+     "opp": "No. 20 Nebraska",
+     "t": "2027-03-04T01:30Z",
+     "net": "BTN"
     },
     {
-     "t": "2027-03-06T15:45:00-05:00",
+     "id": "401921872",
+     "s": 2027,
      "at": "away",
-     "opp": "Michigan State",
-     "net": "CBS",
-     "s": 2027
+     "opp": "No. 5 Michigan State",
+     "t": "2027-03-06T20:45Z",
+     "net": "CBS"
     }
    ],
    "standings": {
@@ -783,10 +928,11 @@
      "Overall"
     ],
     "note": "",
+    "season": 2027,
     "rows": [
      {
       "c": [
-       "1",
+       "T1",
        "Indiana",
        "2-0",
        "14-0"
@@ -794,7 +940,23 @@
      },
      {
       "c": [
-       "2",
+       "T1",
+       "Michigan State",
+       "2-0",
+       "13-1"
+      ]
+     },
+     {
+      "c": [
+       "T1",
+       "UCLA",
+       "2-0",
+       "13-1"
+      ]
+     },
+     {
+      "c": [
+       "T1",
        "USC",
        "2-0",
        "13-1"
@@ -802,71 +964,15 @@
      },
      {
       "c": [
-       "3",
-       "Michigan State",
-       "2-0",
-       "12-1"
-      ]
-     },
-     {
-      "c": [
-       "4",
-       "UCLA",
-       "2-0",
-       "12-1"
-      ]
-     },
-     {
-      "c": [
-       "5",
+       "T1",
        "Illinois",
        "2-0",
-       "11-1"
+       "12-1"
       ]
      },
      {
       "c": [
-       "6",
-       "Iowa",
-       "1-1",
-       "9-4"
-      ]
-     },
-     {
-      "c": [
-       "7",
-       "Maryland",
-       "1-1",
-       "7-7"
-      ]
-     },
-     {
-      "c": [
-       "8",
-       "Rutgers",
-       "1-1",
-       "9-4"
-      ]
-     },
-     {
-      "c": [
-       "9",
-       "Ohio State",
-       "1-1",
-       "8-6"
-      ]
-     },
-     {
-      "c": [
-       "10",
-       "Purdue",
-       "1-1",
-       "8-6"
-      ]
-     },
-     {
-      "c": [
-       "11",
+       "T6",
        "Nebraska",
        "1-1",
        "12-1"
@@ -874,7 +980,23 @@
      },
      {
       "c": [
-       "12",
+       "T6",
+       "Iowa",
+       "1-1",
+       "10-4"
+      ]
+     },
+     {
+      "c": [
+       "T6",
+       "Rutgers",
+       "1-1",
+       "9-4"
+      ]
+     },
+     {
+      "c": [
+       "T6",
        "Michigan",
        "1-1",
        "8-5"
@@ -882,7 +1004,7 @@
      },
      {
       "c": [
-       "13",
+       "T6",
        "Wisconsin",
        "1-1",
        "8-5"
@@ -891,15 +1013,39 @@
      },
      {
       "c": [
-       "14",
-       "Minnesota",
-       "0-2",
-       "9-4"
+       "T6",
+       "Ohio State",
+       "1-1",
+       "8-6"
       ]
      },
      {
       "c": [
-       "15",
+       "T6",
+       "Purdue",
+       "1-1",
+       "8-6"
+      ]
+     },
+     {
+      "c": [
+       "T6",
+       "Maryland",
+       "1-1",
+       "7-7"
+      ]
+     },
+     {
+      "c": [
+       "T14",
+       "Minnesota",
+       "0-2",
+       "10-4"
+      ]
+     },
+     {
+      "c": [
+       "T14",
        "Penn State",
        "0-2",
        "9-5"
@@ -907,7 +1053,7 @@
      },
      {
       "c": [
-       "16",
+       "T14",
        "Oregon",
        "0-2",
        "8-5"
@@ -915,7 +1061,7 @@
      },
      {
       "c": [
-       "17",
+       "T14",
        "Washington",
        "0-2",
        "8-6"
@@ -923,34 +1069,70 @@
      },
      {
       "c": [
-       "18",
+       "T14",
        "Northwestern",
        "0-2",
-       "6-7"
+       "7-7"
       ]
      }
     ]
    },
    "news": [
     {
+     "title": "Wisconsin vs. Colorado St. basketball full guide: How to watch, odds, series history, etc.",
+     "source": "Badger of Honor",
+     "date": "2026-12-30T05:21:24.000Z",
+     "url": "https://badgerofhonor.com/wisconsin-vs-colorado-st-basketball-full-guide-how-to-watch-odds-series-history-etc?utm_source=RSS"
+    },
+    {
+     "title": "Projecting a potential wildcard Wisconsin starting 5 with Jalen Brown now in the fold",
+     "source": "Badger of Honor",
+     "date": "2026-12-28T15:25:40.000Z",
+     "url": "https://badgerofhonor.com/projecting-a-potential-wildcard-wisconsin-starting-5-with-jalen-brown-now-in-the-fold?utm_source=RSS"
+    },
+    {
+     "title": "Former Badger Andrew Rohde turns up on professional basketball team in Sweden",
+     "source": "Badger of Honor",
+     "date": "2026-12-27T15:07:31.000Z",
+     "url": "https://badgerofhonor.com/former-badger-andrew-rohde-turns-up-on-professional-basketball-team-in-sweden?utm_source=RSS"
+    },
+    {
+     "title": "Jalen Brown's stellar debut for Wisconsin left even Greg Gard surprised by his output",
+     "source": "Badger of Honor",
+     "date": "2026-12-23T15:30:11.000Z",
+     "url": "https://badgerofhonor.com/jalen-brown-s-stellar-debut-for-wisconsin-left-even-greg-gard-surprised-by-his-output?utm_source=RSS"
+    },
+    {
+     "title": "Nolan Winter scores 14 points, Wisconsin beats Purdue Fort Wayne 71-40",
+     "source": "ESPN",
+     "date": "2026-12-23T03:19:32Z",
+     "url": "https://www.espn.com/ncb/recap?gameId=401920898"
+    },
+    {
      "title": "Badgers rout Purdue Fort Wayne, 71-40",
      "source": "Yahoo Sports",
      "date": "2026-12-22T17:00:00Z",
      "url": "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-basketball-vs-purdue-fort-223535210.html"
-    },
-    {
-     "title": "Wisconsin handles Auburn in Nashville",
-     "source": "UW Athletics",
-     "date": "2026-12-19T17:00:00Z",
-     "url": "https://uwbadgers.com/news/2026/12/20/mens-basketball-wisconsin-bounces-back-against-auburn-winning-74-60"
     }
    ],
    "highlights": [
+    {
+     "title": "Purdue Fort Wayne Mastodons vs. Wisconsin Badgers",
+     "source": "ESPN",
+     "date": "2026-12-23T03:12:36Z",
+     "url": "https://www.espn.com/video/clip/_/id/50864094/game-highlights"
+    },
     {
      "title": "Purdue Fort Wayne at Wisconsin",
      "source": "YouTube",
      "date": "2026-12-22T17:00:00Z",
      "url": "https://www.youtube.com/watch?v=cErHcAd0vyg"
+    },
+    {
+     "title": "Wisconsin Badgers vs. Auburn Tigers",
+     "source": "ESPN",
+     "date": "2026-12-19T23:20:21Z",
+     "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights"
     },
     {
      "title": "Auburn vs. Wisconsin",
@@ -959,268 +1141,335 @@
      "url": "https://www.youtube.com/watch?v=p6IkkR6-XFU"
     }
    ],
-   "updated": "2026-12-29T21:00:00-05:00",
-   "id": "basketball"
+   "updated": "2026-12-30T14:40:21.836Z"
   },
   "volleyball": {
+   "id": "volleyball",
    "name": "Wisconsin volleyball",
    "short": "Badger volleyball",
+   "off": "The next season starts in late August.",
    "record": "26-9",
    "place": "14-3 in the Big Ten, tied for 2nd",
-   "summary": "The Badgers upset top-seeded Kentucky to reach the Final Four, where Pittsburgh beat them in four sets.",
-   "off": "The season is over. The next one starts in late August, and its schedule isn’t out yet.",
+   "summary": "Last game: lost 1-3 vs. Pittsburgh (NCAA national semifinal, San Antonio).",
    "games": [
     {
-     "d": "2026-08-21",
+     "id": "401883393",
+     "s": 2026,
      "at": "neutral",
      "opp": "Kentucky",
+     "t": "2026-08-22T01:00Z",
      "res": "L",
      "score": "0-3",
-     "s": 2026
+     "note": "Jeep AVCA First Serve, Milwaukee",
+     "rank": 6
     },
     {
-     "d": "2026-08-22",
+     "id": "401883551",
+     "s": 2026,
      "at": "neutral",
      "opp": "Louisville",
+     "t": "2026-08-22T20:00Z",
      "res": "W",
      "score": "3-0",
-     "s": 2026
+     "note": "Jeep AVCA First Serve, Milwaukee",
+     "rank": 6
     },
     {
-     "d": "2026-08-28",
+     "id": "401884084",
+     "s": 2026,
      "at": "neutral",
      "opp": "Stanford",
+     "t": "2026-08-29T01:00Z",
      "res": "L",
      "score": "1-3",
-     "s": 2026
+     "note": "Opening Spike Classic, Pittsburgh",
+     "rank": 6
     },
     {
-     "d": "2026-08-30",
+     "id": "401884085",
+     "s": 2026,
      "at": "away",
      "opp": "Pittsburgh",
+     "t": "2026-08-30T16:00Z",
      "res": "L",
      "score": "0-3",
-     "s": 2026
+     "note": "Opening Spike Classic",
+     "rank": 6
     },
     {
-     "d": "2026-09-02",
+     "id": "401883554",
+     "s": 2026,
      "at": "home",
      "opp": "Florida",
+     "t": "2026-09-03T00:45Z",
      "res": "W",
      "score": "3-2",
-     "s": 2026
+     "note": "Allstate Big Ten/SEC Volleyball Challenge",
+     "rank": 5
     },
     {
-     "d": "2026-09-03",
+     "id": "401883264",
+     "s": 2026,
      "at": "home",
      "opp": "Auburn",
+     "t": "2026-09-04T00:00Z",
      "res": "W",
      "score": "3-0",
-     "s": 2026
+     "note": "Allstate Big Ten/SEC Volleyball Challenge",
+     "rank": 5
     },
     {
-     "d": "2026-09-11",
+     "id": "401883529",
+     "s": 2026,
      "at": "away",
      "opp": "Texas A&M",
+     "t": "2026-09-12T00:00Z",
      "res": "W",
      "score": "3-2",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-09-13",
+     "id": "401883515",
+     "s": 2026,
      "at": "away",
      "opp": "Texas",
+     "t": "2026-09-13T19:00Z",
      "res": "L",
      "score": "1-3",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-09-17",
+     "id": "401884086",
+     "s": 2026,
      "at": "home",
      "opp": "Marquette",
+     "t": "2026-09-18T00:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-09-18",
+     "id": "401884087",
+     "s": 2026,
      "at": "home",
      "opp": "Milwaukee",
+     "t": "2026-09-19T00:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-09-24",
+     "id": "401884088",
+     "s": 2026,
      "at": "home",
      "opp": "Oregon",
+     "t": "2026-09-25T00:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-09-27",
+     "id": "401884089",
+     "s": 2026,
      "at": "away",
      "opp": "Purdue",
+     "t": "2026-09-27T20:00Z",
      "res": "W",
      "score": "3-0",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-10-01",
+     "id": "401884090",
+     "s": 2026,
      "at": "home",
      "opp": "Indiana",
+     "t": "2026-10-02T01:00Z",
      "res": "W",
      "score": "3-2",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-10-04",
+     "id": "401884091",
+     "s": 2026,
      "at": "away",
      "opp": "Minnesota",
+     "t": "2026-10-04T22:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-10-08",
+     "id": "401884092",
+     "s": 2026,
      "at": "away",
      "opp": "Illinois",
+     "t": "2026-10-09T00:30Z",
      "res": "W",
      "score": "3-0",
-     "s": 2026
+     "rank": 7
     },
     {
-     "d": "2026-10-10",
+     "id": "401884093",
+     "s": 2026,
      "at": "away",
      "opp": "Nebraska",
+     "t": "2026-10-10T23:00Z",
      "res": "L",
      "score": "0-3",
-     "s": 2026
+     "rank": 7
     },
     {
-     "d": "2026-10-16",
+     "id": "401884154",
+     "s": 2026,
      "at": "home",
      "opp": "Maryland",
+     "t": "2026-10-17T00:00Z",
      "res": "W",
      "score": "3-0",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-10-18",
+     "id": "401884155",
+     "s": 2026,
      "at": "away",
      "opp": "Iowa",
+     "t": "2026-10-18T18:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-10-23",
+     "id": "401884156",
+     "s": 2026,
      "at": "home",
      "opp": "Washington",
+     "t": "2026-10-24T01:00Z",
      "res": "L",
      "score": "2-3",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-10-25",
+     "id": "401884157",
+     "s": 2026,
      "at": "home",
      "opp": "Michigan",
+     "t": "2026-10-25T17:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 6
     },
     {
-     "d": "2026-10-30",
+     "id": "401884158",
+     "s": 2026,
      "at": "away",
      "opp": "USC",
+     "t": "2026-10-31T02:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 8
     },
     {
-     "d": "2026-11-01",
+     "id": "401884159",
+     "s": 2026,
      "at": "away",
      "opp": "UCLA",
+     "t": "2026-11-01T22:00Z",
      "res": "W",
      "score": "3-0",
-     "s": 2026
+     "rank": 8
     },
     {
-     "d": "2026-11-05",
+     "id": "401884160",
+     "s": 2026,
      "at": "home",
      "opp": "Michigan State",
+     "t": "2026-11-06T01:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 7
     },
     {
-     "d": "2026-11-08",
+     "id": "401884161",
+     "s": 2026,
      "at": "home",
      "opp": "Penn State",
+     "t": "2026-11-08T21:00Z",
      "res": "L",
      "score": "2-3",
-     "s": 2026
+     "rank": 7
     },
     {
-     "d": "2026-11-12",
+     "id": "401903486",
+     "s": 2026,
      "at": "away",
      "opp": "Rutgers",
+     "t": "2026-11-12T23:00Z",
      "res": "W",
      "score": "3-0",
-     "s": 2026
+     "rank": 9
     },
     {
-     "d": "2026-11-13",
+     "id": "401884163",
+     "s": 2026,
      "at": "away",
      "opp": "Ohio State",
+     "t": "2026-11-14T00:00Z",
      "res": "W",
      "score": "3-1",
-     "s": 2026
+     "rank": 9
     },
     {
-     "d": "2026-11-17",
+     "id": "401884164",
+     "s": 2026,
      "at": "home",
      "opp": "Northwestern",
+     "t": "2026-11-18T01:00Z",
      "res": "W",
      "score": "3-0",
-     "s": 2026
+     "rank": 9
     },
     {
-     "d": "2026-11-22",
+     "id": "401931742",
+     "s": 2026,
      "at": "neutral",
      "opp": "Michigan State",
+     "t": "2026-11-23T01:45Z",
      "res": "W",
      "score": "3-1",
-     "note": "Big Ten Tournament",
-     "s": 2026
+     "note": "Big Ten Tournament - Quarterfinal, Fishers",
+     "rank": 9
     },
     {
-     "d": "2026-11-24",
+     "id": "401931744",
+     "s": 2026,
      "at": "neutral",
      "opp": "Penn State",
+     "t": "2026-11-25T01:00Z",
      "res": "W",
      "score": "3-1",
-     "note": "Big Ten Tournament",
-     "s": 2026
+     "note": "Big Ten Tournament - Semifinal, Fishers",
+     "rank": 8
     },
     {
-     "d": "2026-11-25",
+     "id": "401931745",
+     "s": 2026,
      "at": "neutral",
      "opp": "Nebraska",
+     "t": "2026-11-26T01:00Z",
      "res": "L",
      "score": "0-3",
-     "note": "Big Ten Tournament final",
-     "s": 2026
+     "note": "Big Ten Tournament - Championship, Fishers",
+     "rank": 8
     },
     {
-     "d": "2026-12-03",
+     "id": "401933331",
+     "s": 2026,
      "at": "home",
      "opp": "New Hampshire",
+     "t": "2026-12-04T01:00Z",
      "res": "W",
      "score": "3-0",
-     "note": "NCAA first round",
-     "s": 2026
+     "note": "NCAA Tournament - First Round"
     },
     {
      "d": "2026-12-04",
@@ -1307,6 +1556,30 @@
    },
    "news": [
     {
+     "title": "Audrey Flanagan's knee surgery paints a couple Wisconsin decisions in a new light",
+     "source": "Badger of Honor",
+     "date": "2026-12-29T17:07:01.000Z",
+     "url": "https://badgerofhonor.com/audrey-flanagan-s-knee-surgery-paints-a-couple-wisconsin-decisions-in-a-new-light?utm_source=RSS"
+    },
+    {
+     "title": "Kelly Sheffield's next transfer portal decision for Wisconsin may not be as thrilling",
+     "source": "Badger of Honor",
+     "date": "2026-12-27T17:30:00.000Z",
+     "url": "https://badgerofhonor.com/kelly-sheffield-s-next-transfer-portal-decision-for-wisconsin-may-not-be-as-thrilling?utm_source=RSS"
+    },
+    {
+     "title": "How Ksenia Rakhmanchik changes the Wisconsin rotation and the 2 players she pushes the most",
+     "source": "Badger of Honor",
+     "date": "2026-12-25T14:00:01.000Z",
+     "url": "https://badgerofhonor.com/how-ksenia-rakhmanchik-changes-the-wisconsin-rotation-and-the-2-players-she-pushes-the-most?utm_source=RSS"
+    },
+    {
+     "title": "Kelly Sheffield just made a HUGE splash in the transfer portal signing Big 12 POY",
+     "source": "Badger of Honor",
+     "date": "2026-12-24T21:12:52.000Z",
+     "url": "https://badgerofhonor.com/kelly-sheffield-just-made-a-huge-splash-in-the-transfer-portal-signing-big-12-poy?utm_source=RSS"
+    },
+    {
      "title": "Badgers land All-American Ksenia Rakhmanchik",
      "source": "Bucky’s 5th Quarter",
      "date": "2026-12-24T17:00:00Z",
@@ -1321,10 +1594,22 @@
    ],
    "highlights": [
     {
+     "title": "Wisconsin vs. Pittsburgh",
+     "source": "ESPN",
+     "date": "2026-12-18T05:28:23Z",
+     "url": "https://www.espn.com/video/clip/_/id/50815388/game-highlights"
+    },
+    {
      "title": "NCAA semifinal: Pittsburgh vs. Wisconsin",
      "source": "YouTube",
      "date": "2026-12-17T17:00:00Z",
      "url": "https://www.youtube.com/watch?v=Vjp2Z23Vwp8"
+    },
+    {
+     "title": "Wisconsin vs. Kentucky",
+     "source": "ESPN",
+     "date": "2026-12-13T21:28:10Z",
+     "url": "https://www.espn.com/video/clip/_/id/50772099/game-highlights"
     },
     {
      "title": "Wisconsin beats Kentucky to reach the Final Four",
@@ -1333,126 +1618,1987 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2026-12-29T21:00:00-05:00",
-   "id": "volleyball"
+   "updated": "2026-12-30T14:40:21.836Z"
   },
   "brewers": {
+   "id": "brewers",
    "name": "Milwaukee Brewers",
    "short": "Brewers",
+   "off": "The next schedule usually comes out in the summer.",
    "record": "103-59",
    "place": "2026 World Series champions",
-   "summary": "Milwaukee won its first title by beating Tampa Bay in five games. Owners have locked out the players since December 2, so the 2027 dates below could move.",
-   "off": "The next schedule isn’t out yet.",
+   "summary": "Last game: won 4-1 at Tampa Bay Rays (World Series - Game 5).",
    "games": [
     {
-     "d": "2026-10-28",
+     "id": "401816647",
+     "s": 2026,
+     "at": "neutral",
+     "opp": "Atlanta Braves",
+     "t": "2026-08-23T23:00Z",
+     "res": "L",
+     "score": "2-4",
+     "note": "Little League Classic, Williamsport"
+    },
+    {
+     "id": "401816670",
+     "s": 2026,
      "at": "away",
-     "opp": "Tampa Bay Rays",
+     "opp": "New York Mets",
+     "t": "2026-08-25T23:10Z",
+     "res": "L",
+     "score": "2-3"
+    },
+    {
+     "id": "401816685",
+     "s": 2026,
+     "at": "away",
+     "opp": "New York Mets",
+     "t": "2026-08-26T23:10Z",
      "res": "W",
-     "score": "4-1",
-     "note": "World Series Game 5, title clinched",
-     "s": 2026
+     "score": "8-1"
     },
     {
-     "t": "2027-02-19T15:10:00-05:00",
+     "id": "401816699",
+     "s": 2026,
+     "at": "away",
+     "opp": "New York Mets",
+     "t": "2026-08-27T23:10Z",
+     "res": "W",
+     "score": "8-2"
+    },
+    {
+     "id": "401816713",
+     "s": 2026,
      "at": "home",
-     "opp": "Los Angeles Angels",
-     "note": "Spring training opener, Phoenix",
-     "s": 2027
+     "opp": "Texas Rangers",
+     "t": "2026-08-28T23:40Z",
+     "res": "W",
+     "score": "6-1"
     },
     {
-     "t": "2027-03-19T21:10:00-04:00",
+     "id": "401816728",
+     "s": 2026,
+     "at": "home",
+     "opp": "Texas Rangers",
+     "t": "2026-08-29T23:15Z",
+     "res": "W",
+     "score": "5-3"
+    },
+    {
+     "id": "401816743",
+     "s": 2026,
+     "at": "home",
+     "opp": "Texas Rangers",
+     "t": "2026-08-30T18:10Z",
+     "res": "L",
+     "score": "4-7"
+    },
+    {
+     "id": "401816754",
+     "s": 2026,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "t": "2026-08-31T23:40Z",
+     "res": "L",
+     "score": "3-17"
+    },
+    {
+     "id": "401816768",
+     "s": 2026,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "t": "2026-09-01T23:40Z",
+     "res": "W",
+     "score": "9-4"
+    },
+    {
+     "id": "401816783",
+     "s": 2026,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "t": "2026-09-02T23:40Z",
+     "res": "W",
+     "score": "9-5"
+    },
+    {
+     "id": "401816793",
+     "s": 2026,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "t": "2026-09-03T23:15Z",
+     "res": "L",
+     "score": "1-2"
+    },
+    {
+     "id": "401816802",
+     "s": 2026,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2026-09-04T22:10Z",
+     "res": "W",
+     "score": "10-7"
+    },
+    {
+     "id": "401816817",
+     "s": 2026,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2026-09-05T22:40Z",
+     "res": "L",
+     "score": "3-5"
+    },
+    {
+     "id": "401816832",
+     "s": 2026,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2026-09-06T16:10Z",
+     "res": "L",
+     "score": "8-12"
+    },
+    {
+     "id": "401816848",
+     "s": 2026,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2026-09-07T18:10Z",
+     "res": "W",
+     "score": "4-3"
+    },
+    {
+     "id": "401816861",
+     "s": 2026,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2026-09-08T23:40Z",
+     "res": "W",
+     "score": "4-3"
+    },
+    {
+     "id": "401816876",
+     "s": 2026,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2026-09-09T23:40Z",
+     "res": "W",
+     "score": "8-6"
+    },
+    {
+     "id": "401816897",
+     "s": 2026,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2026-09-11T23:40Z",
+     "res": "W",
+     "score": "20-0"
+    },
+    {
+     "id": "401816912",
+     "s": 2026,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2026-09-12T23:10Z",
+     "res": "W",
+     "score": "13-9"
+    },
+    {
+     "id": "401816927",
+     "s": 2026,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2026-09-13T18:10Z",
+     "res": "L",
+     "score": "3-4"
+    },
+    {
+     "id": "401816948",
+     "s": 2026,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2026-09-15T22:40Z",
+     "res": "W",
+     "score": "5-1"
+    },
+    {
+     "id": "401816963",
+     "s": 2026,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2026-09-16T22:40Z",
+     "res": "W",
+     "score": "5-4"
+    },
+    {
+     "id": "401816975",
+     "s": 2026,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2026-09-17T16:35Z",
+     "res": "L",
+     "score": "4-7"
+    },
+    {
+     "id": "401816986",
+     "s": 2026,
+     "at": "away",
+     "opp": "Baltimore Orioles",
+     "t": "2026-09-18T23:05Z",
+     "res": "W",
+     "score": "6-5"
+    },
+    {
+     "id": "401817001",
+     "s": 2026,
+     "at": "away",
+     "opp": "Baltimore Orioles",
+     "t": "2026-09-19T20:05Z",
+     "res": "W",
+     "score": "1-0"
+    },
+    {
+     "id": "401817016",
+     "s": 2026,
+     "at": "away",
+     "opp": "Baltimore Orioles",
+     "t": "2026-09-20T23:20Z",
+     "res": "W",
+     "score": "3-0"
+    },
+    {
+     "id": "401817032",
+     "s": 2026,
+     "at": "away",
+     "opp": "Philadelphia Phillies",
+     "t": "2026-09-22T22:40Z",
+     "res": "L",
+     "score": "4-6"
+    },
+    {
+     "id": "401817047",
+     "s": 2026,
+     "at": "away",
+     "opp": "Philadelphia Phillies",
+     "t": "2026-09-23T22:40Z",
+     "res": "W",
+     "score": "4-1"
+    },
+    {
+     "id": "401817062",
+     "s": 2026,
+     "at": "away",
+     "opp": "Philadelphia Phillies",
+     "t": "2026-09-24T22:05Z",
+     "res": "W",
+     "score": "5-1"
+    },
+    {
+     "id": "401817081",
+     "s": 2026,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2026-09-25T23:40Z",
+     "res": "W",
+     "score": "8-4"
+    },
+    {
+     "id": "401817096",
+     "s": 2026,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2026-09-26T23:10Z",
+     "res": "W",
+     "score": "3-2"
+    },
+    {
+     "id": "401817111",
+     "s": 2026,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2026-09-27T19:10Z",
+     "res": "W",
+     "score": "6-4"
+    },
+    {
+     "id": "401908002",
+     "s": 2026,
      "at": "home",
      "opp": "San Diego Padres",
-     "note": "Spring training, Phoenix",
-     "s": 2027
+     "t": "2026-10-04T00:30Z",
+     "res": "W",
+     "score": "3-2",
+     "note": "NLDS - Game 1"
     },
     {
-     "d": "2027-03-22",
+     "id": "401908003",
+     "s": 2026,
+     "at": "home",
+     "opp": "San Diego Padres",
+     "t": "2026-10-04T20:00Z",
+     "res": "W",
+     "score": "4-3",
+     "note": "NLDS - Game 2"
+    },
+    {
+     "id": "401908004",
+     "s": 2026,
+     "at": "away",
+     "opp": "San Diego Padres",
+     "t": "2026-10-07T01:30Z",
+     "res": "L",
+     "score": "3-4",
+     "note": "NLDS - Game 3"
+    },
+    {
+     "id": "401908005",
+     "s": 2026,
+     "at": "away",
+     "opp": "San Diego Padres",
+     "t": "2026-10-08T02:00Z",
+     "res": "W",
+     "score": "3-1",
+     "note": "NLDS - Game 4"
+    },
+    {
+     "id": "401908030",
+     "s": 2026,
+     "at": "home",
+     "opp": "Los Angeles Dodgers",
+     "t": "2026-10-12T00:00Z",
+     "res": "W",
+     "score": "2-1",
+     "note": "NLCS - Game 1"
+    },
+    {
+     "id": "401908031",
+     "s": 2026,
+     "at": "home",
+     "opp": "Los Angeles Dodgers",
+     "t": "2026-10-12T21:00Z",
+     "res": "W",
+     "score": "7-4",
+     "note": "NLCS - Game 2"
+    },
+    {
+     "id": "401908032",
+     "s": 2026,
+     "at": "away",
+     "opp": "Los Angeles Dodgers",
+     "t": "2026-10-15T00:00Z",
+     "res": "W",
+     "score": "6-2",
+     "note": "NLCS - Game 3"
+    },
+    {
+     "id": "401908033",
+     "s": 2026,
+     "at": "away",
+     "opp": "Los Angeles Dodgers",
+     "t": "2026-10-16T00:00Z",
+     "res": "W",
+     "score": "6-4",
+     "note": "NLCS - Game 4"
+    },
+    {
+     "id": "401908042",
+     "s": 2026,
+     "at": "home",
+     "opp": "Tampa Bay Rays",
+     "t": "2026-10-24T00:00Z",
+     "res": "W",
+     "score": "3-2",
+     "note": "World Series - Game 1"
+    },
+    {
+     "id": "401908043",
+     "s": 2026,
+     "at": "home",
+     "opp": "Tampa Bay Rays",
+     "t": "2026-10-25T00:00Z",
+     "res": "W",
+     "score": "5-4",
+     "note": "World Series - Game 2"
+    },
+    {
+     "id": "401908044",
+     "s": 2026,
+     "at": "away",
+     "opp": "Tampa Bay Rays",
+     "t": "2026-10-27T00:00Z",
+     "res": "W",
+     "score": "10-1",
+     "note": "World Series - Game 3"
+    },
+    {
+     "id": "401908045",
+     "s": 2026,
+     "at": "away",
+     "opp": "Tampa Bay Rays",
+     "t": "2026-10-28T00:00Z",
+     "res": "L",
+     "score": "3-4",
+     "note": "World Series - Game 4"
+    },
+    {
+     "id": "401908046",
+     "s": 2026,
+     "at": "away",
+     "opp": "Tampa Bay Rays",
+     "t": "2026-10-29T00:00Z",
+     "res": "W",
+     "score": "4-1",
+     "note": "World Series - Game 5"
+    },
+    {
+     "id": "401917891",
+     "s": 2027,
+     "at": "home",
+     "opp": "Los Angeles Angels",
+     "t": "2027-02-19T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916471",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago White Sox",
+     "t": "2027-02-20T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916490",
+     "s": 2027,
+     "at": "away",
+     "opp": "Colorado Rockies",
+     "d": "2027-02-21",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916508",
+     "s": 2027,
+     "at": "home",
+     "opp": "Texas Rangers",
+     "t": "2027-02-22T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916522",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cleveland Guardians",
+     "d": "2027-02-23",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916537",
+     "s": 2027,
+     "at": "home",
+     "opp": "Seattle Mariners",
+     "t": "2027-02-24T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916550",
+     "s": 2027,
+     "at": "away",
+     "opp": "Athletics",
+     "t": "2027-02-25T20:05Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916566",
+     "s": 2027,
+     "at": "home",
+     "opp": "Kansas City Royals",
+     "t": "2027-02-26T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916582",
+     "s": 2027,
+     "at": "home",
+     "opp": "Los Angeles Dodgers",
+     "t": "2027-02-27T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916600",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cleveland Guardians",
+     "d": "2027-02-28",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916620",
+     "s": 2027,
+     "at": "away",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-03-02T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916630",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago White Sox",
+     "t": "2027-03-03T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916632",
+     "s": 2027,
+     "at": "away",
+     "opp": "Kansas City Royals",
+     "t": "2027-03-04T01:05Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916648",
+     "s": 2027,
+     "at": "away",
+     "opp": "San Francisco Giants",
+     "t": "2027-03-04T20:05Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916662",
+     "s": 2027,
+     "at": "home",
+     "opp": "Cleveland Guardians",
+     "t": "2027-03-05T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916680",
+     "s": 2027,
+     "at": "away",
+     "opp": "Los Angeles Dodgers",
+     "t": "2027-03-06T20:05Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916692",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2027-03-07T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916721",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "d": "2027-03-09",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916735",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago White Sox",
+     "t": "2027-03-11T01:05Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916748",
+     "s": 2027,
+     "at": "home",
+     "opp": "San Francisco Giants",
+     "t": "2027-03-11T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916763",
+     "s": 2027,
+     "at": "away",
+     "opp": "San Diego Padres",
+     "t": "2027-03-13T01:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916777",
+     "s": 2027,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2027-03-13T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916797",
+     "s": 2027,
+     "at": "away",
+     "opp": "Los Angeles Angels",
+     "d": "2027-03-14",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916806",
+     "s": 2027,
+     "at": "home",
+     "opp": "Athletics",
+     "t": "2027-03-15T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916820",
+     "s": 2027,
+     "at": "away",
+     "opp": "Seattle Mariners",
+     "t": "2027-03-16T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916835",
+     "s": 2027,
      "at": "away",
      "opp": "Chicago Cubs",
-     "note": "Spring training, Mesa",
-     "s": 2027
+     "t": "2027-03-17T20:05Z",
+     "note": "Spring training"
     },
     {
-     "d": "2027-03-23",
+     "id": "401916830",
+     "s": 2027,
+     "at": "home",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-03-17T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916864",
+     "s": 2027,
+     "at": "home",
+     "opp": "San Diego Padres",
+     "t": "2027-03-20T01:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916881",
+     "s": 2027,
+     "at": "away",
+     "opp": "Texas Rangers",
+     "t": "2027-03-20T19:05Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916894",
+     "s": 2027,
+     "at": "home",
+     "opp": "Colorado Rockies",
+     "t": "2027-03-21T20:10Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401916902",
+     "s": 2027,
      "at": "away",
      "opp": "Chicago Cubs",
-     "note": "Spring training, Mesa",
-     "s": 2027
+     "t": "2027-03-22T20:05Z",
+     "note": "Spring training"
     },
     {
-     "d": "2027-03-25",
+     "id": "401916907",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "t": "2027-03-23T19:05Z",
+     "note": "Spring training"
+    },
+    {
+     "id": "401893765",
+     "s": 2027,
      "at": "home",
      "opp": "Los Angeles Angels",
-     "note": "Opening Day, American Family Field",
-     "s": 2027
+     "t": "2027-03-25T18:10Z",
+     "net": "MLB.TV"
     },
     {
-     "d": "2027-03-27",
+     "id": "401893785",
+     "s": 2027,
      "at": "home",
      "opp": "Los Angeles Angels",
-     "s": 2027
+     "t": "2027-03-27T23:10Z",
+     "net": "MLB.TV"
     },
     {
-     "d": "2027-03-28",
+     "id": "401893800",
+     "s": 2027,
      "at": "home",
      "opp": "Los Angeles Angels",
-     "s": 2027
+     "t": "2027-03-28T18:10Z",
+     "net": "MLB.TV"
     },
     {
-     "d": "2027-03-29",
+     "id": "401893815",
+     "s": 2027,
      "at": "home",
      "opp": "Atlanta Braves",
-     "s": 2027
+     "t": "2027-03-29T23:40Z",
+     "net": "MLB.TV"
     },
     {
-     "d": "2027-03-30",
+     "id": "401893830",
+     "s": 2027,
      "at": "home",
      "opp": "Atlanta Braves",
-     "s": 2027
+     "t": "2027-03-30T23:40Z",
+     "net": "MLB.TV"
     },
     {
-     "d": "2027-03-31",
+     "id": "401893844",
+     "s": 2027,
      "at": "home",
      "opp": "Atlanta Braves",
-     "s": 2027
+     "t": "2027-03-31T17:40Z",
+     "net": "MLB.TV"
     },
     {
+     "id": "401893860",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago White Sox",
      "d": "2027-04-01",
-     "at": "away",
-     "opp": "Chicago White Sox",
-     "s": 2027
+     "net": "MLB.TV"
     },
     {
+     "id": "401893884",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago White Sox",
      "d": "2027-04-03",
-     "at": "away",
-     "opp": "Chicago White Sox",
-     "s": 2027
+     "net": "MLB.TV"
     },
     {
+     "id": "401893899",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago White Sox",
      "d": "2027-04-04",
-     "at": "away",
-     "opp": "Chicago White Sox",
-     "s": 2027
+     "net": "MLB.TV"
     },
     {
-     "d": "2027-04-05",
+     "id": "401893913",
+     "s": 2027,
      "at": "away",
      "opp": "Toronto Blue Jays",
-     "s": 2027
+     "t": "2027-04-05T23:07Z",
+     "net": "MLB.TV"
     },
     {
-     "d": "2027-04-06",
+     "id": "401893927",
+     "s": 2027,
      "at": "away",
      "opp": "Toronto Blue Jays",
-     "s": 2027
+     "t": "2027-04-06T23:07Z",
+     "net": "MLB.TV"
     },
     {
-     "d": "2027-04-07",
+     "id": "401893942",
+     "s": 2027,
      "at": "away",
      "opp": "Toronto Blue Jays",
-     "s": 2027
+     "t": "2027-04-07T19:07Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401893964",
+     "s": 2027,
+     "at": "home",
+     "opp": "Philadelphia Phillies",
+     "t": "2027-04-09T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401893979",
+     "s": 2027,
+     "at": "home",
+     "opp": "Philadelphia Phillies",
+     "t": "2027-04-10T20:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401893994",
+     "s": 2027,
+     "at": "home",
+     "opp": "Philadelphia Phillies",
+     "t": "2027-04-11T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894001",
+     "s": 2027,
+     "at": "home",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-04-12T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894014",
+     "s": 2027,
+     "at": "home",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-04-13T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894029",
+     "s": 2027,
+     "at": "home",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-04-14T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894044",
+     "s": 2027,
+     "at": "home",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-04-15T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894056",
+     "s": 2027,
+     "at": "away",
+     "opp": "Philadelphia Phillies",
+     "t": "2027-04-16T22:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894071",
+     "s": 2027,
+     "at": "away",
+     "opp": "Philadelphia Phillies",
+     "t": "2027-04-17T23:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894086",
+     "s": 2027,
+     "at": "away",
+     "opp": "Philadelphia Phillies",
+     "t": "2027-04-18T17:35Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894098",
+     "s": 2027,
+     "at": "away",
+     "opp": "New York Yankees",
+     "t": "2027-04-19T23:05Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894109",
+     "s": 2027,
+     "at": "away",
+     "opp": "New York Yankees",
+     "t": "2027-04-20T23:05Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894124",
+     "s": 2027,
+     "at": "away",
+     "opp": "New York Yankees",
+     "t": "2027-04-21T23:05Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894145",
+     "s": 2027,
+     "at": "home",
+     "opp": "Colorado Rockies",
+     "t": "2027-04-23T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894160",
+     "s": 2027,
+     "at": "home",
+     "opp": "Colorado Rockies",
+     "t": "2027-04-24T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894175",
+     "s": 2027,
+     "at": "home",
+     "opp": "Colorado Rockies",
+     "t": "2027-04-25T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894192",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "d": "2027-04-26",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894205",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "d": "2027-04-27",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894220",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "d": "2027-04-28",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894237",
+     "s": 2027,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2027-04-30T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894252",
+     "s": 2027,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2027-05-01T23:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894267",
+     "s": 2027,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2027-05-02T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894286",
+     "s": 2027,
+     "at": "home",
+     "opp": "San Francisco Giants",
+     "t": "2027-05-03T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894301",
+     "s": 2027,
+     "at": "home",
+     "opp": "San Francisco Giants",
+     "t": "2027-05-04T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894316",
+     "s": 2027,
+     "at": "home",
+     "opp": "San Francisco Giants",
+     "t": "2027-05-05T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894324",
+     "s": 2027,
+     "at": "away",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-05-06T23:45Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894336",
+     "s": 2027,
+     "at": "away",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-05-08T00:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894351",
+     "s": 2027,
+     "at": "away",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-05-08T18:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894366",
+     "s": 2027,
+     "at": "away",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-05-09T18:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894391",
+     "s": 2027,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-05-11T22:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894406",
+     "s": 2027,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-05-12T22:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894419",
+     "s": 2027,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-05-13T16:35Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894434",
+     "s": 2027,
+     "at": "home",
+     "opp": "New York Mets",
+     "t": "2027-05-14T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894449",
+     "s": 2027,
+     "at": "home",
+     "opp": "New York Mets",
+     "t": "2027-05-15T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894464",
+     "s": 2027,
+     "at": "home",
+     "opp": "New York Mets",
+     "t": "2027-05-16T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894469",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2027-05-17T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894480",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2027-05-18T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894495",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2027-05-19T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894510",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2027-05-20T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894524",
+     "s": 2027,
+     "at": "away",
+     "opp": "Miami Marlins",
+     "t": "2027-05-21T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894539",
+     "s": 2027,
+     "at": "away",
+     "opp": "Miami Marlins",
+     "t": "2027-05-22T20:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894554",
+     "s": 2027,
+     "at": "away",
+     "opp": "Miami Marlins",
+     "t": "2027-05-23T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894580",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2027-05-25T22:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894595",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2027-05-26T22:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894604",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2027-05-27T16:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894609",
+     "s": 2027,
+     "at": "home",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-05-28T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894624",
+     "s": 2027,
+     "at": "home",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-05-29T20:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894639",
+     "s": 2027,
+     "at": "home",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-05-30T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894660",
+     "s": 2027,
+     "at": "home",
+     "opp": "Los Angeles Dodgers",
+     "t": "2027-05-31T19:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894675",
+     "s": 2027,
+     "at": "home",
+     "opp": "Los Angeles Dodgers",
+     "t": "2027-06-01T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894690",
+     "s": 2027,
+     "at": "home",
+     "opp": "Los Angeles Dodgers",
+     "t": "2027-06-02T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894710",
+     "s": 2027,
+     "at": "away",
+     "opp": "San Diego Padres",
+     "t": "2027-06-05T01:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894725",
+     "s": 2027,
+     "at": "away",
+     "opp": "San Diego Padres",
+     "t": "2027-06-06T00:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894739",
+     "s": 2027,
+     "at": "away",
+     "opp": "San Diego Padres",
+     "t": "2027-06-06T20:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894751",
+     "s": 2027,
+     "at": "away",
+     "opp": "Los Angeles Dodgers",
+     "d": "2027-06-07",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894766",
+     "s": 2027,
+     "at": "away",
+     "opp": "Los Angeles Dodgers",
+     "d": "2027-06-08",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894781",
+     "s": 2027,
+     "at": "away",
+     "opp": "Los Angeles Dodgers",
+     "d": "2027-06-09",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894808",
+     "s": 2027,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-06-11T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894823",
+     "s": 2027,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-06-12T23:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894838",
+     "s": 2027,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-06-13T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894844",
+     "s": 2027,
+     "at": "home",
+     "opp": "Kansas City Royals",
+     "t": "2027-06-14T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894858",
+     "s": 2027,
+     "at": "home",
+     "opp": "Kansas City Royals",
+     "t": "2027-06-15T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894873",
+     "s": 2027,
+     "at": "home",
+     "opp": "Kansas City Royals",
+     "t": "2027-06-16T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894896",
+     "s": 2027,
+     "at": "away",
+     "opp": "Tampa Bay Rays",
+     "t": "2027-06-18T22:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894911",
+     "s": 2027,
+     "at": "away",
+     "opp": "Tampa Bay Rays",
+     "t": "2027-06-19T20:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894926",
+     "s": 2027,
+     "at": "away",
+     "opp": "Tampa Bay Rays",
+     "t": "2027-06-20T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894940",
+     "s": 2027,
+     "at": "away",
+     "opp": "New York Mets",
+     "t": "2027-06-21T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894955",
+     "s": 2027,
+     "at": "away",
+     "opp": "New York Mets",
+     "t": "2027-06-22T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894969",
+     "s": 2027,
+     "at": "away",
+     "opp": "New York Mets",
+     "t": "2027-06-23T17:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401894996",
+     "s": 2027,
+     "at": "home",
+     "opp": "Washington Nationals",
+     "t": "2027-06-25T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895011",
+     "s": 2027,
+     "at": "home",
+     "opp": "Washington Nationals",
+     "t": "2027-06-26T20:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895026",
+     "s": 2027,
+     "at": "home",
+     "opp": "Washington Nationals",
+     "t": "2027-06-27T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895030",
+     "s": 2027,
+     "at": "home",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-06-28T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895045",
+     "s": 2027,
+     "at": "home",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-06-29T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895060",
+     "s": 2027,
+     "at": "home",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-06-30T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895084",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2027-07-02T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895099",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2027-07-03T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895114",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2027-07-04T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895124",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cincinnati Reds",
+     "t": "2027-07-05T16:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895136",
+     "s": 2027,
+     "at": "away",
+     "opp": "Washington Nationals",
+     "t": "2027-07-06T22:45Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895151",
+     "s": 2027,
+     "at": "away",
+     "opp": "Washington Nationals",
+     "t": "2027-07-07T22:45Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895166",
+     "s": 2027,
+     "at": "away",
+     "opp": "Washington Nationals",
+     "t": "2027-07-08T20:05Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895180",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cleveland Guardians",
+     "d": "2027-07-09",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895195",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cleveland Guardians",
+     "d": "2027-07-10",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895211",
+     "s": 2027,
+     "at": "away",
+     "opp": "Cleveland Guardians",
+     "d": "2027-07-11",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895226",
+     "s": 2027,
+     "at": "home",
+     "opp": "Minnesota Twins",
+     "t": "2027-07-16T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895241",
+     "s": 2027,
+     "at": "home",
+     "opp": "Minnesota Twins",
+     "t": "2027-07-17T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895256",
+     "s": 2027,
+     "at": "home",
+     "opp": "Minnesota Twins",
+     "t": "2027-07-18T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895268",
+     "s": 2027,
+     "at": "home",
+     "opp": "Detroit Tigers",
+     "t": "2027-07-19T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895283",
+     "s": 2027,
+     "at": "home",
+     "opp": "Detroit Tigers",
+     "t": "2027-07-20T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895298",
+     "s": 2027,
+     "at": "home",
+     "opp": "Detroit Tigers",
+     "t": "2027-07-21T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895313",
+     "s": 2027,
+     "at": "home",
+     "opp": "Miami Marlins",
+     "t": "2027-07-22T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895325",
+     "s": 2027,
+     "at": "home",
+     "opp": "Miami Marlins",
+     "t": "2027-07-23T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895340",
+     "s": 2027,
+     "at": "home",
+     "opp": "Miami Marlins",
+     "t": "2027-07-24T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895355",
+     "s": 2027,
+     "at": "home",
+     "opp": "Miami Marlins",
+     "t": "2027-07-25T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895381",
+     "s": 2027,
+     "at": "away",
+     "opp": "Seattle Mariners",
+     "t": "2027-07-28T01:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895396",
+     "s": 2027,
+     "at": "away",
+     "opp": "Seattle Mariners",
+     "t": "2027-07-29T01:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895409",
+     "s": 2027,
+     "at": "away",
+     "opp": "Seattle Mariners",
+     "t": "2027-07-29T19:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895417",
+     "s": 2027,
+     "at": "away",
+     "opp": "Colorado Rockies",
+     "t": "2027-07-31T00:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895432",
+     "s": 2027,
+     "at": "away",
+     "opp": "Colorado Rockies",
+     "t": "2027-08-01T00:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895447",
+     "s": 2027,
+     "at": "away",
+     "opp": "Colorado Rockies",
+     "t": "2027-08-01T19:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895459",
+     "s": 2027,
+     "at": "home",
+     "opp": "San Diego Padres",
+     "t": "2027-08-02T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895472",
+     "s": 2027,
+     "at": "home",
+     "opp": "San Diego Padres",
+     "t": "2027-08-03T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895487",
+     "s": 2027,
+     "at": "home",
+     "opp": "San Diego Padres",
+     "t": "2027-08-04T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895506",
+     "s": 2027,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2027-08-06T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895521",
+     "s": 2027,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2027-08-07T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895536",
+     "s": 2027,
+     "at": "home",
+     "opp": "Cincinnati Reds",
+     "t": "2027-08-08T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895557",
+     "s": 2027,
+     "at": "away",
+     "opp": "San Francisco Giants",
+     "d": "2027-08-09",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895571",
+     "s": 2027,
+     "at": "away",
+     "opp": "San Francisco Giants",
+     "d": "2027-08-10",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895586",
+     "s": 2027,
+     "at": "away",
+     "opp": "San Francisco Giants",
+     "d": "2027-08-11",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895592",
+     "s": 2027,
+     "at": "away",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-08-13T02:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895600",
+     "s": 2027,
+     "at": "away",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-08-14T01:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895615",
+     "s": 2027,
+     "at": "away",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-08-15T00:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895630",
+     "s": 2027,
+     "at": "away",
+     "opp": "Arizona Diamondbacks",
+     "t": "2027-08-15T20:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895642",
+     "s": 2027,
+     "at": "home",
+     "opp": "Athletics",
+     "t": "2027-08-16T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895654",
+     "s": 2027,
+     "at": "home",
+     "opp": "Athletics",
+     "t": "2027-08-17T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895669",
+     "s": 2027,
+     "at": "home",
+     "opp": "Athletics",
+     "t": "2027-08-18T19:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895694",
+     "s": 2027,
+     "at": "home",
+     "opp": "Houston Astros",
+     "t": "2027-08-20T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895709",
+     "s": 2027,
+     "at": "home",
+     "opp": "Houston Astros",
+     "t": "2027-08-21T23:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895724",
+     "s": 2027,
+     "at": "home",
+     "opp": "Houston Astros",
+     "t": "2027-08-22T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895739",
+     "s": 2027,
+     "at": "away",
+     "opp": "Atlanta Braves",
+     "t": "2027-08-23T23:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895752",
+     "s": 2027,
+     "at": "away",
+     "opp": "Atlanta Braves",
+     "t": "2027-08-24T23:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895767",
+     "s": 2027,
+     "at": "away",
+     "opp": "Atlanta Braves",
+     "t": "2027-08-25T23:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895794",
+     "s": 2027,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-08-27T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895809",
+     "s": 2027,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-08-28T20:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895824",
+     "s": 2027,
+     "at": "home",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-08-29T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895830",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "d": "2027-08-30",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895841",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "d": "2027-08-31",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895856",
+     "s": 2027,
+     "at": "away",
+     "opp": "Chicago Cubs",
+     "d": "2027-09-01",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895880",
+     "s": 2027,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-09-03T22:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895895",
+     "s": 2027,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-09-04T22:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895910",
+     "s": 2027,
+     "at": "away",
+     "opp": "Pittsburgh Pirates",
+     "t": "2027-09-05T17:35Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895918",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2027-09-06T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895933",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2027-09-07T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895948",
+     "s": 2027,
+     "at": "home",
+     "opp": "Chicago Cubs",
+     "t": "2027-09-08T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895972",
+     "s": 2027,
+     "at": "away",
+     "opp": "Minnesota Twins",
+     "t": "2027-09-10T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401895987",
+     "s": 2027,
+     "at": "away",
+     "opp": "Minnesota Twins",
+     "t": "2027-09-11T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896002",
+     "s": 2027,
+     "at": "away",
+     "opp": "Minnesota Twins",
+     "t": "2027-09-12T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896021",
+     "s": 2027,
+     "at": "home",
+     "opp": "Boston Red Sox",
+     "t": "2027-09-14T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896036",
+     "s": 2027,
+     "at": "home",
+     "opp": "Boston Red Sox",
+     "t": "2027-09-15T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896051",
+     "s": 2027,
+     "at": "home",
+     "opp": "Boston Red Sox",
+     "t": "2027-09-16T17:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896064",
+     "s": 2027,
+     "at": "home",
+     "opp": "Baltimore Orioles",
+     "t": "2027-09-17T23:40Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896079",
+     "s": 2027,
+     "at": "home",
+     "opp": "Baltimore Orioles",
+     "t": "2027-09-18T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896094",
+     "s": 2027,
+     "at": "home",
+     "opp": "Baltimore Orioles",
+     "t": "2027-09-19T18:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896106",
+     "s": 2027,
+     "at": "away",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-09-20T23:45Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896114",
+     "s": 2027,
+     "at": "away",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-09-21T23:45Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896129",
+     "s": 2027,
+     "at": "away",
+     "opp": "St. Louis Cardinals",
+     "t": "2027-09-22T17:15Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896157",
+     "s": 2027,
+     "at": "away",
+     "opp": "Texas Rangers",
+     "t": "2027-09-25T00:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896172",
+     "s": 2027,
+     "at": "away",
+     "opp": "Texas Rangers",
+     "t": "2027-09-25T23:10Z",
+     "net": "MLB.TV"
+    },
+    {
+     "id": "401896187",
+     "s": 2027,
+     "at": "away",
+     "opp": "Texas Rangers",
+     "t": "2027-09-26T19:10Z",
+     "net": "MLB.TV"
     }
    ],
    "standings": {
@@ -1462,7 +3608,8 @@
      "Team",
      "W-L"
     ],
-    "note": "Final 2026 standings.",
+    "note": "",
+    "season": 2026,
     "rows": [
      {
       "c": [
@@ -1510,10 +3657,28 @@
      "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"
     },
     {
-     "title": "Brewers named Organization of the Year again",
-     "source": "Milwaukee Record",
-     "date": "2026-12-07T17:00:00Z",
-     "url": "https://milwaukeerecord.com/press-release/brewers-named-baseball-americas-2026-organization-of-the-year/"
+     "title": "Here are the breakout prospects of the year -- one for each team",
+     "source": "MLB.com",
+     "date": "2026-12-27T20:38:00.000Z",
+     "url": "https://www.mlb.com/brewers/news/one-breakout-prospect-from-each-mlb-club-2026"
+    },
+    {
+     "title": "Best gift each team has ever received",
+     "source": "MLB.com",
+     "date": "2026-12-25T15:00:00.000Z",
+     "url": "https://www.mlb.com/brewers/news/best-gift-for-every-mlb-team"
+    },
+    {
+     "title": "Brewers' no-hitter history",
+     "source": "MLB.com",
+     "date": "2026-12-24T15:10:00.000Z",
+     "url": "https://www.mlb.com/brewers/news/milwaukee-brewers-no-hitter-history-c279737892"
+    },
+    {
+     "title": "These 10 prospects improved their stock the most in 2026",
+     "source": "MLB.com",
+     "date": "2026-12-23T04:43:00.000Z",
+     "url": "https://www.mlb.com/brewers/news/mlb-prospects-rising-stock-after-2026-season"
     },
     {
      "title": "Pitching depth arrives on minor league deals",
@@ -1536,8 +3701,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2026-12-29T21:00:00-05:00",
-   "id": "brewers"
+   "updated": "2026-12-30T14:40:21.836Z"
   }
  }
 }
