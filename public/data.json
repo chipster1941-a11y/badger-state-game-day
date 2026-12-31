@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:49:28.064Z",
+ "updated": "2026-12-31T11:10:43.201Z",
  "teams": {
   "packers": {
    "id": "packers",
@@ -236,6 +236,18 @@
    },
    "news": [
     {
+     "title": "Packers S Xavier McKinney named to 2027 Pro Bowl team",
+     "source": "Packers.com",
+     "date": "2026-12-31T03:01:00.000Z",
+     "url": "https://www.packers.com/news/packers-s-xavier-mckinney-named-to-2027-pro-bowl-team"
+    },
+    {
+     "title": "S Xavier McKinney named to Pro Bowl",
+     "source": "Packers.com",
+     "date": "2026-12-31T03:00:00.000Z",
+     "url": "https://www.packers.com/news/s-xavier-mckinney-named-to-the-pro-bowl-2027"
+    },
+    {
      "title": "Packers activate EDGE Collin Oliver off injured reserve",
      "source": "Packers.com",
      "date": "2026-12-30T21:00:00.000Z",
@@ -258,18 +270,6 @@
      "source": "Packers.com",
      "date": "2026-12-30T15:00:00.000Z",
      "url": "https://www.packers.com/news/packers-dt-warren-brinson-gave-us-some-juice-dec-30-2026"
-    },
-    {
-     "title": "Inbox: All the game film matters",
-     "source": "Packers.com",
-     "date": "2026-12-30T14:30:00.000Z",
-     "url": "https://www.packers.com/news/inbox-all-the-game-film-matters-dec-30-2026"
-    },
-    {
-     "title": "Packers vs. Texans | How to watch, stream & listen | Week 17",
-     "source": "Packers.com",
-     "date": "2026-12-29T21:41:23.000Z",
-     "url": "https://www.packers.com/news/packers-vs-texans-how-to-watch-stream-listen-week-17-2026-season"
     }
    ],
    "highlights": [
@@ -286,7 +286,7 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2026-12-31T02:49:28.064Z"
+   "updated": "2026-12-31T11:10:43.201Z"
   },
   "football": {
    "id": "football",
@@ -634,16 +634,16 @@
      "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2026-12-31T02:49:28.064Z"
+   "updated": "2026-12-31T11:10:43.201Z"
   },
   "basketball": {
    "id": "basketball",
    "name": "Wisconsin men’s basketball",
    "short": "Badger basketball",
    "off": "The next season starts in early November.",
-   "record": "8-5",
+   "record": "9-5",
    "place": "1-1 in the Big Ten, tied for 8th",
-   "summary": "Last game: won 71-40 vs. Purdue Fort Wayne.",
+   "summary": "Last game: won 69-61 vs. Colorado State.",
    "games": [
     {
      "id": "401920893",
@@ -772,7 +772,8 @@
      "at": "home",
      "opp": "Colorado State",
      "t": "2026-12-31T01:00Z",
-     "net": "BTN"
+     "res": "W",
+     "score": "69-61"
     },
     {
      "id": "401921836",
@@ -1023,7 +1024,7 @@
        "T8",
        "Wisconsin",
        "1-1",
-       "8-5"
+       "9-5"
       ],
       "us": true
      },
@@ -1079,6 +1080,24 @@
    },
    "news": [
     {
+     "title": "Greg Gard doesn't sugarcoat why Eian Elmer didn't play for Wisconsin vs. Colorado State",
+     "source": "Badger of Honor",
+     "date": "2026-12-31T04:47:46.000Z",
+     "url": "https://badgerofhonor.com/greg-gard-doesn-t-sugarcoat-why-eian-elmer-didn-t-play-for-wisconsin-vs-colorado-state?utm_source=RSS"
+    },
+    {
+     "title": "Nolan Winter scores 21 points to push Wisconsin past Colorado State 69-61",
+     "source": "ESPN",
+     "date": "2026-12-31T03:31:32Z",
+     "url": "https://www.espn.com/ncb/recap?gameId=401920899"
+    },
+    {
+     "title": "3 ways Wisconsin's win over Colorado State revealed how Greg Gard fixed Wisconsin",
+     "source": "Badger of Honor",
+     "date": "2026-12-31T03:20:10.000Z",
+     "url": "https://badgerofhonor.com/3-ways-wisconsin-s-win-over-colorado-state-revealed-how-greg-gard-fixed-wisconsin?utm_source=RSS"
+    },
+    {
      "title": "Wisconsin vs. Colorado St. basketball full guide: How to watch, odds, series history, etc.",
      "source": "Badger of Honor",
      "date": "2026-12-30T05:21:24.000Z",
@@ -1095,27 +1114,15 @@
      "source": "Badger of Honor",
      "date": "2026-12-27T15:07:31.000Z",
      "url": "https://badgerofhonor.com/former-badger-andrew-rohde-turns-up-on-professional-basketball-team-in-sweden?utm_source=RSS"
-    },
-    {
-     "title": "Jalen Brown's stellar debut for Wisconsin left even Greg Gard surprised by his output",
-     "source": "Badger of Honor",
-     "date": "2026-12-23T15:30:11.000Z",
-     "url": "https://badgerofhonor.com/jalen-brown-s-stellar-debut-for-wisconsin-left-even-greg-gard-surprised-by-his-output?utm_source=RSS"
-    },
-    {
-     "title": "Nolan Winter scores 14 points, Wisconsin beats Purdue Fort Wayne 71-40",
-     "source": "ESPN",
-     "date": "2026-12-23T03:19:32Z",
-     "url": "https://www.espn.com/ncb/recap?gameId=401920898"
-    },
-    {
-     "title": "Badgers rout Purdue Fort Wayne, 71-40",
-     "source": "Yahoo Sports",
-     "date": "2026-12-22T17:00:00Z",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-basketball-vs-purdue-fort-223535210.html"
     }
    ],
    "highlights": [
+    {
+     "title": "Colorado State Rams vs. Wisconsin Badgers",
+     "source": "ESPN",
+     "date": "2026-12-31T03:17:17Z",
+     "url": "https://www.espn.com/video/clip/_/id/50926144/game-highlights"
+    },
     {
      "title": "Purdue Fort Wayne Mastodons vs. Wisconsin Badgers",
      "source": "ESPN",
@@ -1133,15 +1140,9 @@
      "source": "ESPN",
      "date": "2026-12-19T23:20:21Z",
      "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights"
-    },
-    {
-     "title": "Auburn vs. Wisconsin",
-     "source": "YouTube",
-     "date": "2026-12-19T17:00:00Z",
-     "url": "https://www.youtube.com/watch?v=p6IkkR6-XFU"
     }
    ],
-   "updated": "2026-12-31T02:49:28.064Z"
+   "updated": "2026-12-31T11:10:43.201Z"
   },
   "volleyball": {
    "id": "volleyball",
@@ -1618,7 +1619,7 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2026-12-31T02:49:28.064Z"
+   "updated": "2026-12-31T11:10:43.201Z"
   },
   "brewers": {
    "id": "brewers",
@@ -3701,7 +3702,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2026-12-31T02:49:28.064Z"
+   "updated": "2026-12-31T11:10:43.201Z"
   }
  }
 }
