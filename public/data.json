@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:10:43.201Z",
+ "updated": "2026-12-31T18:52:26.321Z",
  "teams": {
   "packers": {
    "id": "packers",
@@ -236,6 +236,12 @@
    },
    "news": [
     {
+     "title": "Inbox: That's how you grow as a football team",
+     "source": "Packers.com",
+     "date": "2026-12-31T14:30:00.000Z",
+     "url": "https://www.packers.com/news/inbox-that-s-how-you-grow-as-a-football-team-dec-31-2026"
+    },
+    {
      "title": "Packers S Xavier McKinney named to 2027 Pro Bowl team",
      "source": "Packers.com",
      "date": "2026-12-31T03:01:00.000Z",
@@ -264,12 +270,6 @@
      "source": "Packers.com",
      "date": "2026-12-30T20:03:41.000Z",
      "url": "https://www.packers.com/news/mike-s-mid-week-chat-how-do-the-packers-attack-the-texans-dec-30-2026"
-    },
-    {
-     "title": "Packers DT Warren Brinson 'gave us some juice'",
-     "source": "Packers.com",
-     "date": "2026-12-30T15:00:00.000Z",
-     "url": "https://www.packers.com/news/packers-dt-warren-brinson-gave-us-some-juice-dec-30-2026"
     }
    ],
    "highlights": [
@@ -286,7 +286,7 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2026-12-31T11:10:43.201Z"
+   "updated": "2026-12-31T18:52:26.321Z"
   },
   "football": {
    "id": "football",
@@ -634,7 +634,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2026-12-31T11:10:43.201Z"
+   "updated": "2026-12-31T18:52:26.321Z"
   },
   "basketball": {
    "id": "basketball",
@@ -1080,6 +1080,12 @@
    },
    "news": [
     {
+     "title": "The biggest question mark facing Greg Gard and Wisconsin heading into the new year",
+     "source": "Badger of Honor",
+     "date": "2026-12-31T17:27:27.000Z",
+     "url": "https://badgerofhonor.com/the-biggest-question-mark-facing-greg-gard-and-wisconsin-heading-into-the-new-year?utm_source=RSS"
+    },
+    {
      "title": "Greg Gard doesn't sugarcoat why Eian Elmer didn't play for Wisconsin vs. Colorado State",
      "source": "Badger of Honor",
      "date": "2026-12-31T04:47:46.000Z",
@@ -1108,12 +1114,6 @@
      "source": "Badger of Honor",
      "date": "2026-12-28T15:25:40.000Z",
      "url": "https://badgerofhonor.com/projecting-a-potential-wildcard-wisconsin-starting-5-with-jalen-brown-now-in-the-fold?utm_source=RSS"
-    },
-    {
-     "title": "Former Badger Andrew Rohde turns up on professional basketball team in Sweden",
-     "source": "Badger of Honor",
-     "date": "2026-12-27T15:07:31.000Z",
-     "url": "https://badgerofhonor.com/former-badger-andrew-rohde-turns-up-on-professional-basketball-team-in-sweden?utm_source=RSS"
     }
    ],
    "highlights": [
@@ -1142,7 +1142,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights"
     }
    ],
-   "updated": "2026-12-31T11:10:43.201Z"
+   "updated": "2026-12-31T18:52:26.321Z"
   },
   "volleyball": {
    "id": "volleyball",
@@ -1619,7 +1619,7 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2026-12-31T11:10:43.201Z"
+   "updated": "2026-12-31T18:52:26.321Z"
   },
   "brewers": {
    "id": "brewers",
@@ -3652,6 +3652,12 @@
    },
    "news": [
     {
+     "title": "The Crew's all-time single-season team",
+     "source": "MLB.com",
+     "date": "2026-12-31T14:15:00.000Z",
+     "url": "https://www.mlb.com/brewers/news/brewers-all-time-single-season-team"
+    },
+    {
      "title": "Baseball’s lockout is nearly a month old",
      "source": "Yahoo Sports",
      "date": "2026-12-29T17:00:00Z",
@@ -3680,12 +3686,6 @@
      "source": "MLB.com",
      "date": "2026-12-23T04:43:00.000Z",
      "url": "https://www.mlb.com/brewers/news/mlb-prospects-rising-stock-after-2026-season"
-    },
-    {
-     "title": "Pitching depth arrives on minor league deals",
-     "source": "MLB Trade Rumors",
-     "date": "2026-12-11T17:00:00Z",
-     "url": "https://www.mlbtraderumors.com/milwaukee-brewers"
     }
    ],
    "highlights": [
@@ -3702,7 +3702,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2026-12-31T11:10:43.201Z"
+   "updated": "2026-12-31T18:52:26.321Z"
   }
  }
 }
