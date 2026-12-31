@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:27:41.195Z",
+ "updated": "2026-12-31T02:49:28.064Z",
  "teams": {
   "packers": {
    "id": "packers",
@@ -286,7 +286,7 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2026-12-30T21:27:41.195Z"
+   "updated": "2026-12-31T02:49:28.064Z"
   },
   "football": {
    "id": "football",
@@ -505,15 +505,15 @@
      {
       "c": [
        "T9",
-       "Nebraska",
+       "Penn State",
        "4-5",
-       "7-5"
+       "8-5"
       ]
      },
      {
       "c": [
        "T9",
-       "Penn State",
+       "Nebraska",
        "4-5",
        "7-5"
       ]
@@ -634,7 +634,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2026-12-30T21:27:41.195Z"
+   "updated": "2026-12-31T02:49:28.064Z"
   },
   "basketball": {
    "id": "basketball",
@@ -642,7 +642,7 @@
    "short": "Badger basketball",
    "off": "The next season starts in early November.",
    "record": "8-5",
-   "place": "1-1 in the Big Ten, tied for 6th",
+   "place": "1-1 in the Big Ten, tied for 8th",
    "summary": "Last game: won 71-40 vs. Purdue Fort Wayne.",
    "games": [
     {
@@ -957,14 +957,6 @@
      {
       "c": [
        "T1",
-       "USC",
-       "2-0",
-       "13-1"
-      ]
-     },
-     {
-      "c": [
-       "T1",
        "Illinois",
        "2-0",
        "12-1"
@@ -972,7 +964,31 @@
      },
      {
       "c": [
-       "T6",
+       "T5",
+       "USC",
+       "2-1",
+       "13-2"
+      ]
+     },
+     {
+      "c": [
+       "T5",
+       "Purdue",
+       "2-1",
+       "9-6"
+      ]
+     },
+     {
+      "c": [
+       "T5",
+       "Ohio State",
+       "2-1",
+       "9-6"
+      ]
+     },
+     {
+      "c": [
+       "T8",
        "Nebraska",
        "1-1",
        "13-1"
@@ -980,7 +996,7 @@
      },
      {
       "c": [
-       "T6",
+       "T8",
        "Iowa",
        "1-1",
        "10-4"
@@ -988,7 +1004,7 @@
      },
      {
       "c": [
-       "T6",
+       "T8",
        "Rutgers",
        "1-1",
        "9-4"
@@ -996,7 +1012,7 @@
      },
      {
       "c": [
-       "T6",
+       "T8",
        "Michigan",
        "1-1",
        "9-5"
@@ -1004,7 +1020,7 @@
      },
      {
       "c": [
-       "T6",
+       "T8",
        "Wisconsin",
        "1-1",
        "8-5"
@@ -1013,23 +1029,7 @@
      },
      {
       "c": [
-       "T6",
-       "Ohio State",
-       "1-1",
-       "8-6"
-      ]
-     },
-     {
-      "c": [
-       "T6",
-       "Purdue",
-       "1-1",
-       "8-6"
-      ]
-     },
-     {
-      "c": [
-       "T6",
+       "T8",
        "Maryland",
        "1-1",
        "7-7"
@@ -1055,8 +1055,8 @@
       "c": [
        "T14",
        "Oregon",
-       "0-2",
-       "8-5"
+       "0-3",
+       "8-6"
       ]
      },
      {
@@ -1141,7 +1141,7 @@
      "url": "https://www.youtube.com/watch?v=p6IkkR6-XFU"
     }
    ],
-   "updated": "2026-12-30T21:27:41.195Z"
+   "updated": "2026-12-31T02:49:28.064Z"
   },
   "volleyball": {
    "id": "volleyball",
@@ -1618,7 +1618,7 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2026-12-30T21:27:41.195Z"
+   "updated": "2026-12-31T02:49:28.064Z"
   },
   "brewers": {
    "id": "brewers",
@@ -3701,7 +3701,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2026-12-30T21:27:41.195Z"
+   "updated": "2026-12-31T02:49:28.064Z"
   }
  }
 }
