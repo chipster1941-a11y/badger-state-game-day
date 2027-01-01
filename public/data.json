@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:46:11.326Z",
+ "updated": "2027-01-01T17:32:31.461Z",
  "teams": {
   "packers": {
    "id": "packers",
@@ -236,6 +236,18 @@
    },
    "news": [
     {
+     "title": "Packers keeping focus on Texans amid playoff uncertainty",
+     "source": "Packers.com",
+     "date": "2027-01-01T15:30:00.000Z",
+     "url": "https://www.packers.com/news/packers-keeping-focus-on-texans-amid-playoff-uncertainty-week-17-2026-season"
+    },
+    {
+     "title": "Inbox: Because there's no such thing",
+     "source": "Packers.com",
+     "date": "2027-01-01T14:30:00.000Z",
+     "url": "https://www.packers.com/news/inbox-because-there-s-no-such-thing-jan-1-2027"
+    },
+    {
      "title": "Packers' Franklin hasn't heard from Monangai since reaching out",
      "source": "ESPN",
      "date": "2026-12-31T23:22:03Z",
@@ -258,18 +270,6 @@
      "source": "Packers.com",
      "date": "2026-12-31T21:39:54.000Z",
      "url": "https://www.packers.com/news/lambeau-field-ready-for-packers-texans-game-monday-week-17-2026-season"
-    },
-    {
-     "title": "Packers welcoming John Michels, Sean Jones as featured alumni this week",
-     "source": "Packers.com",
-     "date": "2026-12-31T21:30:00.000Z",
-     "url": "https://www.packers.com/news/packers-welcoming-john-michels-sean-jones-as-featured-alumni-this-week-17-2026-season"
-    },
-    {
-     "title": "Inbox: That's how you grow as a football team",
-     "source": "Packers.com",
-     "date": "2026-12-31T14:30:00.000Z",
-     "url": "https://www.packers.com/news/inbox-that-s-how-you-grow-as-a-football-team-dec-31-2026"
     }
    ],
    "highlights": [
@@ -286,7 +286,7 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2027-01-01T00:46:11.326Z"
+   "updated": "2027-01-01T17:32:31.461Z"
   },
   "football": {
    "id": "football",
@@ -578,6 +578,12 @@
    },
    "news": [
     {
+     "title": "Colton Joseph has zero excuses against OU following Brent Venables’ update on his defense",
+     "source": "Badger of Honor",
+     "date": "2027-01-01T17:27:44.000Z",
+     "url": "https://badgerofhonor.com/colton-joseph-has-zero-excuses-against-ou-following-brent-venables-update-on-his-defense?utm_source=RSS"
+    },
+    {
      "title": "Mason Posa plans to give John Mateer a \"bad day\" and the Wisconsin numbers back him up",
      "source": "Badger of Honor",
      "date": "2026-12-31T21:32:01.000Z",
@@ -606,12 +612,6 @@
      "source": "Badger of Honor",
      "date": "2026-12-28T15:28:23.000Z",
      "url": "https://badgerofhonor.com/wisconsin-badger-news-qb-retentions-andrew-rohde-overseas-braelon-allen-history-and-more?utm_source=RSS"
-    },
-    {
-     "title": "Citrus Bowl guide, with Colton Joseph staying",
-     "source": "Badger of Honor",
-     "date": "2026-12-26T17:00:00Z",
-     "url": "https://badgerofhonor.com/wisconsin-vs-oklahoma-in-the-citrus-bowl-guide-how-to-watch-odds-series-history-etc"
     }
    ],
    "highlights": [
@@ -634,7 +634,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2027-01-01T00:46:11.326Z"
+   "updated": "2027-01-01T17:32:31.461Z"
   },
   "basketball": {
    "id": "basketball",
@@ -1142,7 +1142,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights"
     }
    ],
-   "updated": "2027-01-01T00:46:11.326Z"
+   "updated": "2027-01-01T17:32:31.461Z"
   },
   "volleyball": {
    "id": "volleyball",
@@ -1619,7 +1619,7 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2027-01-01T00:46:11.326Z"
+   "updated": "2027-01-01T17:32:31.461Z"
   },
   "brewers": {
    "id": "brewers",
@@ -3702,7 +3702,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2027-01-01T00:46:11.326Z"
+   "updated": "2027-01-01T17:32:31.461Z"
   }
  }
 }
