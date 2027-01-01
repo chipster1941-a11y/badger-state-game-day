@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:52:26.321Z",
+ "updated": "2027-01-01T00:46:11.326Z",
  "teams": {
   "packers": {
    "id": "packers",
@@ -236,40 +236,40 @@
    },
    "news": [
     {
+     "title": "Packers' Franklin hasn't heard from Monangai since reaching out",
+     "source": "ESPN",
+     "date": "2026-12-31T23:22:03Z",
+     "url": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check"
+    },
+    {
+     "title": "Packers' other strong Pro Bowl candidates got aced out",
+     "source": "Packers.com",
+     "date": "2026-12-31T22:41:10.000Z",
+     "url": "https://www.packers.com/news/packers-other-strong-pro-bowl-candidates-got-aced-out-dec-31-2026"
+    },
+    {
+     "title": "Packers-Texans Injury Report | Dec. 31, 2026",
+     "source": "Packers.com",
+     "date": "2026-12-31T22:02:52.000Z",
+     "url": "https://www.packers.com/news/packers-texans-injury-report-dec-31-2026"
+    },
+    {
+     "title": "Lambeau Field ready for Packers-Texans game Monday",
+     "source": "Packers.com",
+     "date": "2026-12-31T21:39:54.000Z",
+     "url": "https://www.packers.com/news/lambeau-field-ready-for-packers-texans-game-monday-week-17-2026-season"
+    },
+    {
+     "title": "Packers welcoming John Michels, Sean Jones as featured alumni this week",
+     "source": "Packers.com",
+     "date": "2026-12-31T21:30:00.000Z",
+     "url": "https://www.packers.com/news/packers-welcoming-john-michels-sean-jones-as-featured-alumni-this-week-17-2026-season"
+    },
+    {
      "title": "Inbox: That's how you grow as a football team",
      "source": "Packers.com",
      "date": "2026-12-31T14:30:00.000Z",
      "url": "https://www.packers.com/news/inbox-that-s-how-you-grow-as-a-football-team-dec-31-2026"
-    },
-    {
-     "title": "Packers S Xavier McKinney named to 2027 Pro Bowl team",
-     "source": "Packers.com",
-     "date": "2026-12-31T03:01:00.000Z",
-     "url": "https://www.packers.com/news/packers-s-xavier-mckinney-named-to-2027-pro-bowl-team"
-    },
-    {
-     "title": "S Xavier McKinney named to Pro Bowl",
-     "source": "Packers.com",
-     "date": "2026-12-31T03:00:00.000Z",
-     "url": "https://www.packers.com/news/s-xavier-mckinney-named-to-the-pro-bowl-2027"
-    },
-    {
-     "title": "Packers activate EDGE Collin Oliver off injured reserve",
-     "source": "Packers.com",
-     "date": "2026-12-30T21:00:00.000Z",
-     "url": "https://www.packers.com/news/packers-activate-edge-collin-oliver-off-injured-reserve-dec-30-2026"
-    },
-    {
-     "title": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
-     "source": "ESPN",
-     "date": "2026-12-30T20:33:16Z",
-     "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab"
-    },
-    {
-     "title": "Mike's Mid-Week Chat: How do the Packers attack the Texans?",
-     "source": "Packers.com",
-     "date": "2026-12-30T20:03:41.000Z",
-     "url": "https://www.packers.com/news/mike-s-mid-week-chat-how-do-the-packers-attack-the-texans-dec-30-2026"
     }
    ],
    "highlights": [
@@ -286,7 +286,7 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2026-12-31T18:52:26.321Z"
+   "updated": "2027-01-01T00:46:11.326Z"
   },
   "football": {
    "id": "football",
@@ -450,21 +450,21 @@
        "T1",
        "UCLA",
        "7-2",
-       "10-3"
-      ]
-     },
-     {
-      "c": [
-       "T4",
-       "USC",
-       "6-3",
-       "9-3"
+       "11-3"
       ]
      },
      {
       "c": [
        "T4",
        "Oregon",
+       "6-3",
+       "9-4"
+      ]
+     },
+     {
+      "c": [
+       "T4",
+       "USC",
        "6-3",
        "9-4"
       ]
@@ -497,6 +497,14 @@
      {
       "c": [
        "T9",
+       "Nebraska",
+       "4-5",
+       "8-5"
+      ]
+     },
+     {
+      "c": [
+       "T9",
        "Northwestern",
        "4-5",
        "8-5"
@@ -508,14 +516,6 @@
        "Penn State",
        "4-5",
        "8-5"
-      ]
-     },
-     {
-      "c": [
-       "T9",
-       "Nebraska",
-       "4-5",
-       "7-5"
       ]
      },
      {
@@ -578,6 +578,12 @@
    },
    "news": [
     {
+     "title": "Mason Posa plans to give John Mateer a \"bad day\" and the Wisconsin numbers back him up",
+     "source": "Badger of Honor",
+     "date": "2026-12-31T21:32:01.000Z",
+     "url": "https://badgerofhonor.com/mason-posa-plans-to-give-john-mateer-a-bad-day-and-the-wisconsin-numbers-back-him-up?utm_source=RSS"
+    },
+    {
      "title": "A Wisconsin fan’s New Year’s Resolutions for Luke Fickell in 2027",
      "source": "Badger of Honor",
      "date": "2026-12-29T22:31:19.000Z",
@@ -606,12 +612,6 @@
      "source": "Badger of Honor",
      "date": "2026-12-26T17:00:00Z",
      "url": "https://badgerofhonor.com/wisconsin-vs-oklahoma-in-the-citrus-bowl-guide-how-to-watch-odds-series-history-etc"
-    },
-    {
-     "title": "Sources: Wisconsin, Colton Joseph reach deal for '27 season",
-     "source": "ESPN",
-     "date": "2026-12-26T16:29:42Z",
-     "url": "https://www.espn.com/college-football/story/_/id/50884502/sources-wisconsin-colton-joseph-reach-deal-27-season"
     }
    ],
    "highlights": [
@@ -634,7 +634,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2026-12-31T18:52:26.321Z"
+   "updated": "2027-01-01T00:46:11.326Z"
   },
   "basketball": {
    "id": "basketball",
@@ -1142,7 +1142,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights"
     }
    ],
-   "updated": "2026-12-31T18:52:26.321Z"
+   "updated": "2027-01-01T00:46:11.326Z"
   },
   "volleyball": {
    "id": "volleyball",
@@ -1619,7 +1619,7 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2026-12-31T18:52:26.321Z"
+   "updated": "2027-01-01T00:46:11.326Z"
   },
   "brewers": {
    "id": "brewers",
@@ -3652,6 +3652,12 @@
    },
    "news": [
     {
+     "title": "10 prospect storylines to watch in 2027",
+     "source": "MLB.com",
+     "date": "2026-12-31T22:33:10.000Z",
+     "url": "https://www.mlb.com/brewers/news/pipeline-podcast-10-prospect-storylines-in-2027"
+    },
+    {
      "title": "The Crew's all-time single-season team",
      "source": "MLB.com",
      "date": "2026-12-31T14:15:00.000Z",
@@ -3680,12 +3686,6 @@
      "source": "MLB.com",
      "date": "2026-12-24T15:10:00.000Z",
      "url": "https://www.mlb.com/brewers/news/milwaukee-brewers-no-hitter-history-c279737892"
-    },
-    {
-     "title": "These 10 prospects improved their stock the most in 2026",
-     "source": "MLB.com",
-     "date": "2026-12-23T04:43:00.000Z",
-     "url": "https://www.mlb.com/brewers/news/mlb-prospects-rising-stock-after-2026-season"
     }
    ],
    "highlights": [
@@ -3702,7 +3702,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2026-12-31T18:52:26.321Z"
+   "updated": "2027-01-01T00:46:11.326Z"
   }
  }
 }
