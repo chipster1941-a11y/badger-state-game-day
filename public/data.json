@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:37:17.184Z",
+ "updated": "2027-01-02T14:37:22.837Z",
  "teams": {
   "packers": {
    "id": "packers",
@@ -236,6 +236,12 @@
    },
    "news": [
     {
+     "title": "Inbox: The Packers' locker room knows the truth",
+     "source": "Packers.com",
+     "date": "2027-01-02T14:00:00.000Z",
+     "url": "https://www.packers.com/news/inbox-the-packers-locker-room-knows-the-truth-jan-2-2027"
+    },
+    {
      "title": "Packers-Texans Injury Report | Jan. 1, 2027",
      "source": "Packers.com",
      "date": "2027-01-01T21:23:47.000Z",
@@ -264,12 +270,6 @@
      "source": "Packers.com",
      "date": "2026-12-31T22:41:10.000Z",
      "url": "https://www.packers.com/news/packers-other-strong-pro-bowl-candidates-got-aced-out-dec-31-2026"
-    },
-    {
-     "title": "Packers-Texans Injury Report | Dec. 31, 2026",
-     "source": "Packers.com",
-     "date": "2026-12-31T22:02:52.000Z",
-     "url": "https://www.packers.com/news/packers-texans-injury-report-dec-31-2026"
     }
    ],
    "highlights": [
@@ -286,7 +286,7 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2027-01-02T06:37:17.184Z"
+   "updated": "2027-01-02T14:37:22.837Z"
   },
   "football": {
    "id": "football",
@@ -578,6 +578,12 @@
    },
    "news": [
     {
+     "title": "Wisconsin vs. Oklahoma final game day odds and a score prediction for the Citrus Bowl",
+     "source": "Badger of Honor",
+     "date": "2027-01-02T12:00:01.000Z",
+     "url": "https://badgerofhonor.com/wisconsin-vs-oklahoma-final-game-day-odds-and-a-score-prediction-for-the-citrus-bowl?utm_source=RSS"
+    },
+    {
      "title": "Colton Joseph has zero excuses against OU following Brent Venables’ update on his defense",
      "source": "Badger of Honor",
      "date": "2027-01-01T17:27:44.000Z",
@@ -606,12 +612,6 @@
      "source": "Badger of Honor",
      "date": "2026-12-28T22:46:15.000Z",
      "url": "https://badgerofhonor.com/luke-fickell-wisconsin-should-target-edge-dom-nichols-in-michigan-s-transfer-portal-exodus?utm_source=RSS"
-    },
-    {
-     "title": "Wisconsin Badger news: QB retentions, Andrew Rohde overseas, Braelon Allen history, and more",
-     "source": "Badger of Honor",
-     "date": "2026-12-28T15:28:23.000Z",
-     "url": "https://badgerofhonor.com/wisconsin-badger-news-qb-retentions-andrew-rohde-overseas-braelon-allen-history-and-more?utm_source=RSS"
     }
    ],
    "highlights": [
@@ -634,7 +634,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2027-01-02T06:37:17.184Z"
+   "updated": "2027-01-02T14:37:22.837Z"
   },
   "basketball": {
    "id": "basketball",
@@ -1142,7 +1142,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights"
     }
    ],
-   "updated": "2027-01-02T06:37:17.184Z"
+   "updated": "2027-01-02T14:37:22.837Z"
   },
   "volleyball": {
    "id": "volleyball",
@@ -1619,7 +1619,7 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2027-01-02T06:37:17.184Z"
+   "updated": "2027-01-02T14:37:22.837Z"
   },
   "brewers": {
    "id": "brewers",
@@ -3702,7 +3702,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2027-01-02T06:37:17.184Z"
+   "updated": "2027-01-02T14:37:22.837Z"
   }
  }
 }
