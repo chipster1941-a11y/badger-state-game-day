@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:48:20.057Z",
+ "updated": "2027-01-02T06:37:17.184Z",
  "teams": {
   "packers": {
    "id": "packers",
@@ -286,7 +286,7 @@
      "url": "https://www.youtube.com/watch?v=ViKTFpuXraM"
     }
    ],
-   "updated": "2027-01-01T23:48:20.057Z"
+   "updated": "2027-01-02T06:37:17.184Z"
   },
   "football": {
    "id": "football",
@@ -634,7 +634,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50414429/full-highlights"
     }
    ],
-   "updated": "2027-01-01T23:48:20.057Z"
+   "updated": "2027-01-02T06:37:17.184Z"
   },
   "basketball": {
    "id": "basketball",
@@ -1142,7 +1142,7 @@
      "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights"
     }
    ],
-   "updated": "2027-01-01T23:48:20.057Z"
+   "updated": "2027-01-02T06:37:17.184Z"
   },
   "volleyball": {
    "id": "volleyball",
@@ -1619,7 +1619,7 @@
      "url": "https://sports.yahoo.com/college-sports/articles/wisconsin-volleyball-vs-kentucky-highlights-213204189.html"
     }
    ],
-   "updated": "2027-01-01T23:48:20.057Z"
+   "updated": "2027-01-02T06:37:17.184Z"
   },
   "brewers": {
    "id": "brewers",
@@ -2086,7 +2086,7 @@
      "s": 2027,
      "at": "away",
      "opp": "Cleveland Guardians",
-     "d": "2027-02-23",
+     "t": "2027-02-23T20:05Z",
      "note": "Spring training"
     },
     {
@@ -2126,7 +2126,7 @@
      "s": 2027,
      "at": "away",
      "opp": "Cleveland Guardians",
-     "d": "2027-02-28",
+     "t": "2027-02-28T20:05Z",
      "note": "Spring training"
     },
     {
@@ -2190,7 +2190,7 @@
      "s": 2027,
      "at": "away",
      "opp": "Cincinnati Reds",
-     "d": "2027-03-09",
+     "t": "2027-03-09T20:05Z",
      "note": "Spring training"
     },
     {
@@ -3702,7 +3702,7 @@
      "url": "https://www.mlb.com/video/game/849799"
     }
    ],
-   "updated": "2027-01-01T23:48:20.057Z"
+   "updated": "2027-01-02T06:37:17.184Z"
   }
  }
 }
